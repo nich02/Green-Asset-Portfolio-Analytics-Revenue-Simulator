@@ -1,0 +1,59 @@
+nace_code,section_code,section_name,division_2digit,sector_description,lseg_trbc_industry_group,w_emissions,w_innovation,w_resource_use
+01.11,A,"Agriculture, forestry and fishing",01,"Growing of cereals (except rice), leguminous crops and oil seeds",Agricultural Products,0.42,0.14,0.44
+01.13,A,"Agriculture, forestry and fishing",01,"Growing of vegetables and melons, roots and tubers",Agricultural Products,0.42,0.14,0.44
+01.41,A,"Agriculture, forestry and fishing",01,Raising of dairy cattle,Agricultural Products,0.42,0.14,0.44
+01.61,A,"Agriculture, forestry and fishing",01,Support activities for crop production,Agricultural Products,0.42,0.14,0.44
+02.10,A,"Agriculture, forestry and fishing",02,Silviculture and other forestry activities,Paper & Forest Products,0.33,0.32,0.35
+03.11,A,"Agriculture, forestry and fishing",03,Marine fishing,Agricultural Products,0.42,0.14,0.44
+05.10,B,Mining and quarrying,05,Mining of hard coal,Coal,0.49,0.05,0.46
+06.10,B,Mining and quarrying,06,Extraction of crude petroleum,Oil & Gas,0.3168,0.297,0.3862
+07.10,B,Mining and quarrying,07,Mining of iron ores,Metals & Mining,0.44,0.09,0.47
+08.11,B,Mining and quarrying,08,"Quarrying of ornamental and building stone, limestone, gypsum, chalk and slate",Construction Materials,0.36,0.28,0.36
+09.10,B,Mining and quarrying,09,Support activities for petroleum and natural gas extraction,Oil & Gas Related Equipment and Services,0.46,0.14,0.4
+10.51,C,Manufacturing,10,Operation of dairies and cheese making,Food & Tobacco,0.4545,0.0909,0.4546
+10.61,C,Manufacturing,10,Manufacture of grain mill products,Food & Tobacco,0.4545,0.0909,0.4546
+13.10,C,Manufacturing,13,Preparation and spinning of textile fibres,Textiles & Apparel,0.26,0.37,0.37
+17.12,C,Manufacturing,17,Manufacture of paper and paperboard,Paper & Forest Products,0.33,0.32,0.35
+20.15,C,Manufacturing,20,Manufacture of fertilisers and nitrogen compounds,Chemicals,0.32,0.34,0.34
+23.51,C,Manufacturing,23,Manufacture of cement,Construction Materials,0.36,0.28,0.36
+25.30,C,Manufacturing,25,"Manufacture of steam generators, except central heating hot water boilers","Machinery, Tools, Heavy Vehicles, Trains & Ships",0.25,0.53,0.22
+27.11,C,Manufacturing,27,"Manufacture of electric motors, generators and transformers",Electrical Components & Equipment,0.3333,0.2828,0.3839
+28.11,C,Manufacturing,28,"Manufacture of engines and turbines, except aircraft, vehicle and cycle engines","Machinery, Tools, Heavy Vehicles, Trains & Ships",0.25,0.53,0.22
+29.10,C,Manufacturing,29,Manufacture of motor vehicles,Automobiles & Auto Parts,0.2871,0.4752,0.2377
+35.11,D,"Electricity, gas, steam and air conditioning supply",35,Production of electricity,Electric Utilities & IPPs / Renewable Energy,0.36,0.31,0.33
+35.12,D,"Electricity, gas, steam and air conditioning supply",35,Transmission of electricity,Electric Utilities & IPPs,0.3737,0.2929,0.3334
+35.13,D,"Electricity, gas, steam and air conditioning supply",35,Distribution of electricity,Electric Utilities & IPPs,0.3737,0.2929,0.3334
+35.22,D,"Electricity, gas, steam and air conditioning supply",35,Distribution of gaseous fuels through mains,Natural Gas Utilities,0.3267,0.3267,0.3466
+36.00,E,"Water supply; sewerage, waste management and remediation activities",36,"Water collection, treatment and supply",Water & Related Utilities,0.3535,0.2929,0.3536
+37.00,E,"Water supply; sewerage, waste management and remediation activities",37,Sewerage,Water & Related Utilities,0.3535,0.2929,0.3536
+38.21,E,"Water supply; sewerage, waste management and remediation activities",38,Treatment and disposal of non-hazardous waste,Water & Related Utilities,0.3535,0.2929,0.3536
+41.20,F,Construction,41,Construction of residential and non-residential buildings,Construction & Engineering,0.38,0.38,0.24
+42.12,F,Construction,42,Construction of railways and underground railways,Construction & Engineering,0.38,0.38,0.24
+42.22,F,Construction,42,Construction of utility projects for electricity and telecommunications,Construction & Engineering,0.38,0.38,0.24
+43.21,F,Construction,43,Electrical installation,Construction & Engineering,0.38,0.38,0.24
+43.22,F,Construction,43,"Plumbing, heat and air-conditioning installation",Homebuilding & Construction Supplies,0.28,0.44,0.28
+46.90,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,46,Non-specialised wholesale trade,Diversified Industrial Goods Wholesale,0.21,0.5,0.29
+47.11,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,47,"Retail sale in non-specialised stores with food, beverages or tobacco predominating",Food & Drug Retailing,0.46,0.21,0.33
+47.30,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,47,Retail sale of automotive fuel in specialised stores,Specialty Retailers,0.4,0.27,0.33
+49.20,H,Transportation and storage,49,Freight rail transport,Freight & Logistics Services,0.36,0.33,0.31
+49.31,H,Transportation and storage,49,Urban and suburban passenger land transport,Passenger Transportation Services,0.3939,0.1818,0.4243
+49.39,H,Transportation and storage,49,Other passenger land transport n.e.c.,Passenger Transportation Services,0.3939,0.1818,0.4243
+49.41,H,Transportation and storage,49,Freight transport by road,Freight & Logistics Services,0.36,0.33,0.31
+52.10,H,Transportation and storage,52,Warehousing and storage,Transport Infrastructure,0.42,0.13,0.45
+55.10,I,Accommodation and food service activities,55,Hotels and similar accommodation,Hotels & Entertainment Services,0.4444,0.0707,0.4849
+56.10,I,Accommodation and food service activities,56,Restaurants and mobile food service activities,Hotels & Entertainment Services,0.4444,0.0707,0.4849
+61.10,J,Information and communication,61,Wired telecommunications activities,Telecommunications Services,0.35,0.3,0.35
+62.01,J,Information and communication,62,Computer programming activities,Software & IT Services,0.2222,0.4444,0.3334
+64.19,K,Financial and insurance activities,64,Other monetary intermediation,Banking Services,0.1683,0.6634,0.1683
+65.12,K,Financial and insurance activities,65,Non-life insurance,Insurance,0.2,0.6,0.2
+68.10,L,Real estate activities,68,Buying and selling of own real estate,Real Estate Operations,0.38,0.24,0.38
+68.20,L,Real estate activities,68,Renting and operating of own or leased real estate,Residential & Commercial REITs,0.43,0.11,0.46
+71.12,M,"Professional, scientific and technical activities",71,Engineering activities and related technical consultancy,Professional & Commercial Services,0.33,0.29,0.38
+77.11,N,Administrative and support service activities,77,Renting and leasing of cars and light motor vehicles,Passenger Transportation Services,0.3939,0.1818,0.4243
+84.11,O,Public administration and defence; compulsory social security,84,General public administration activities,Government Activity,0.3333,0.3333,0.3334
+85.31,P,Education,85,General secondary education,"School, College & University",0.3333,0.3333,0.3334
+86.10,Q,Human health and social work activities,86,Hospital activities,Healthcare Providers & Services,0.4,0.13,0.47
+93.11,R,"Arts, entertainment and recreation",93,Operation of sports facilities,Hotels & Entertainment Services,0.4444,0.0707,0.4849
+94.99,S,Other service activities,94,Activities of other membership organisations n.e.c.,"Institutions, Associations & Organizations",0.3333,0.3333,0.3334
+97.00,T,Activities of households as employers,97,Activities of households as employers of domestic personnel,Personal & Household Products & Services,0.3663,0.2673,0.3664
+99.00,U,Activities of extraterritorial organisations and bodies,99,Activities of extraterritorial organisations and bodies,Government Activity,0.3333,0.3333,0.3334

@@ -1,0 +1,501 @@
+loan_id,origination_date,borrower_segment,industry_sector,county,product_description,purpose,collateral_type,currency,disbursed_amount,tenor_period
+LN-2022-00001,2022-06-06,SME,Energy,Kisumu,Utility-scale solar photovoltaic project,Development and operation of a 25 MW solar photovoltaic power plant,Guarantee,KES,37445000.0,18months
+LN-2023-00002,2025-09-16,Corporate,Energy,Garissa,Utility-scale solar photovoltaic project,Development and operation of a 25 MW solar photovoltaic power plant,Receivables,KES,559220000.0,180months
+LN-2024-00003,2022-05-31,SME,Agriculture,Mombasa,Climate-smart dairy production facility,"Investment in biogas digesters, manure management and energy-efficient milk cooling",Land & Building,KES,8232000.0,180months
+LN-2025-00004,2025-05-05,SME,Agriculture,Kilifi,Agroforestry and soil restoration programme,"Establish agroforestry, restore degraded land and implement soil conservation",Equipment,KES,82934000.0,60months
+LN-2026-00005,2025-07-11,Corporate,Public Infrastructure,Kajiado,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Guarantee,KES,512653000.0,18months
+LN-2022-00006,2025-08-24,SME,Manufacturing,Nakuru,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Land & Building,KES,11108000.0,48months
+LN-2023-00007,2026-01-09,SME,Agriculture,Uasin Gishu,Commercial grain storage facility,Construction of energy-efficient grain storage with solar rooftop system,Vehicle,KES,31675000.0,180months
+LN-2024-00008,2024-02-28,Corporate,Agriculture,Nyeri,Climate-smart dairy production facility,"Investment in biogas digesters, manure management and energy-efficient milk cooling",Land & Building,KES,602983000.0,60months
+LN-2025-00009,2025-09-29,SME,Agriculture,Kilifi,Agroforestry and soil restoration programme,"Establish agroforestry, restore degraded land and implement soil conservation",Cash Deposit,KES,69979000.0,48months
+LN-2026-00010,2025-01-31,Corporate,Transport,Nairobi,Electric bus fleet financing,Acquisition of electric buses and installation of charging infrastructure,Land & Building,KES,292672000.0,36months
+LN-2022-00011,2024-02-28,Retail,Transport,Machakos,Diesel truck fleet expansion,Purchase of new diesel-powered heavy goods vehicles,Unsecured,KES,47251000.0,240months
+LN-2023-00012,2023-02-02,SME,Water & Sanitation,Uasin Gishu,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Guarantee,KES,5659000.0,36months
+LN-2024-00013,2026-02-11,Corporate,Agriculture,Nakuru,Commercial grain storage facility,Construction of energy-efficient grain storage with solar rooftop system,Equipment,KES,413529000.0,24months
+LN-2025-00014,2025-12-19,SME,Public Infrastructure,Garissa,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Equipment,KES,64498000.0,120months
+LN-2026-00015,2025-05-10,Retail,Water & Sanitation,Kajiado,Municipal wastewater treatment upgrade,Upgrade wastewater treatment plant and reuse treated water for irrigation,Unsecured,KES,82517000.0,6months
+LN-2022-00016,2023-09-13,SME,Water & Sanitation,Kiambu,Municipal wastewater treatment upgrade,Upgrade wastewater treatment plant and reuse treated water for irrigation,Guarantee,KES,75942000.0,180months
+LN-2023-00017,2025-04-01,SME,Water & Sanitation,Meru,Municipal wastewater treatment upgrade,Upgrade wastewater treatment plant and reuse treated water for irrigation,Receivables,KES,16746000.0,240months
+LN-2024-00018,2025-09-24,SME,Energy,Mombasa,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Vehicle,KES,39805000.0,120months
+LN-2025-00019,2024-05-21,SME,Energy,Kakamega,Mini-grid battery storage project,Deploy battery energy storage integrated with renewable mini-grid generation,Equipment,KES,13326000.0,24months
+LN-2026-00020,2022-03-18,SME,Hospitality,Kajiado,Hotel solar water heating installation,Install solar thermal water heating and energy-efficient equipment,Equipment,KES,58138000.0,12months
+LN-2022-00021,2026-06-03,Corporate,Energy,Machakos,Natural gas distribution network,Expansion of natural gas pipeline and associated fossil fuel infrastructure,Receivables,KES,629141000.0,60months
+LN-2023-00022,2025-07-27,Retail,Transport,Nyeri,Rail freight electrification upgrade,Electrification of rail freight operations and associated infrastructure,Unsecured,KES,27864000.0,120months
+LN-2024-00023,2026-05-04,Corporate,Agriculture,Kiambu,Solar-powered irrigation pumps for smallholder farms,Purchase and installation of solar photovoltaic irrigation pumps and drip irrigation systems,Unsecured,KES,309455000.0,120months
+LN-2025-00024,2023-10-11,Corporate,Real Estate,Uasin Gishu,Green commercial building retrofit,"Retrofit of building envelope, efficient HVAC, heat pumps and LED lighting",Equipment,KES,129641000.0,60months
+LN-2026-00025,2024-03-21,SME,Public Infrastructure,Laikipia,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Cash Deposit,KES,40566000.0,36months
+LN-2022-00026,2022-08-16,SME,Energy,Kiambu,Natural gas distribution network,Expansion of natural gas pipeline and associated fossil fuel infrastructure,Unsecured,KES,19481000.0,36months
+LN-2023-00027,2024-09-14,Corporate,Hospitality,Nakuru,Hotel solar water heating installation,Install solar thermal water heating and energy-efficient equipment,Cash Deposit,KES,288652000.0,18months
+LN-2024-00028,2025-03-18,Retail,Hospitality,Kakamega,Hotel solar water heating installation,Install solar thermal water heating and energy-efficient equipment,Land & Building,KES,70819000.0,6months
+LN-2025-00029,2025-01-07,Retail,Water & Sanitation,Turkana,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Land & Building,KES,26723000.0,24months
+LN-2026-00030,2025-05-10,Retail,Transport,Kiambu,Diesel truck fleet expansion,Purchase of new diesel-powered heavy goods vehicles,Unsecured,KES,70784000.0,84months
+LN-2022-00031,2024-02-01,Retail,Agriculture,Nyeri,Commercial grain storage facility,Construction of energy-efficient grain storage with solar rooftop system,Guarantee,KES,33089000.0,18months
+LN-2023-00032,2025-11-09,Retail,Trade,Nakuru,General working capital facility,General working capital to support day-to-day operations; no specific green use,Receivables,KES,24686000.0,180months
+LN-2024-00033,2023-02-24,Retail,Transport,Kajiado,Electric bus fleet financing,Acquisition of electric buses and installation of charging infrastructure,Guarantee,KES,12094000.0,24months
+LN-2025-00034,2025-04-09,SME,Real Estate,Kilifi,Standard residential mortgage,Purchase of residential property; no documented energy performance information,Cash Deposit,KES,17192000.0,84months
+LN-2026-00035,2025-11-09,SME,Public Infrastructure,Mombasa,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Cash Deposit,KES,66942000.0,6months
+LN-2022-00036,2022-01-13,SME,Agriculture,Mombasa,Agroforestry and soil restoration programme,"Establish agroforestry, restore degraded land and implement soil conservation",Land & Building,KES,56596000.0,240months
+LN-2023-00037,2024-04-05,SME,Transport,Nairobi,Diesel truck fleet expansion,Purchase of new diesel-powered heavy goods vehicles,Cash Deposit,KES,66417000.0,12months
+LN-2024-00038,2025-05-19,SME,Transport,Meru,Diesel truck fleet expansion,Purchase of new diesel-powered heavy goods vehicles,Guarantee,KES,39143000.0,18months
+LN-2025-00039,2024-06-03,Corporate,Energy,Mombasa,Mini-grid battery storage project,Deploy battery energy storage integrated with renewable mini-grid generation,Equipment,KES,97750000.0,60months
+LN-2026-00040,2024-09-22,SME,Energy,Machakos,Utility-scale solar photovoltaic project,Development and operation of a 25 MW solar photovoltaic power plant,Receivables,KES,9956000.0,60months
+LN-2022-00041,2024-02-09,Corporate,Agriculture,Kilifi,Climate-smart dairy production facility,"Investment in biogas digesters, manure management and energy-efficient milk cooling",Guarantee,KES,310444000.0,60months
+LN-2023-00042,2025-03-15,Retail,Water & Sanitation,Kiambu,Municipal wastewater treatment upgrade,Upgrade wastewater treatment plant and reuse treated water for irrigation,Cash Deposit,KES,48154000.0,24months
+LN-2024-00043,2022-05-19,SME,Public Infrastructure,Nakuru,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Unsecured,KES,54042000.0,24months
+LN-2025-00044,2025-08-31,SME,Agriculture,Turkana,Commercial grain storage facility,Construction of energy-efficient grain storage with solar rooftop system,Land & Building,KES,47166000.0,12months
+LN-2026-00045,2022-06-08,Retail,Agriculture,Kiambu,Agroforestry and soil restoration programme,"Establish agroforestry, restore degraded land and implement soil conservation",Equipment,USD,200100.0,24months
+LN-2022-00046,2024-09-05,SME,Manufacturing,Mombasa,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Equipment,KES,2862000.0,6months
+LN-2023-00047,2023-09-01,SME,Manufacturing,Machakos,Energy-efficient industrial motor replacement,Replace inefficient motors with high-efficiency motors and variable speed drives,Vehicle,KES,18436000.0,84months
+LN-2024-00048,2024-02-04,Corporate,Manufacturing,Laikipia,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Guarantee,USD,2079000.0,120months
+LN-2025-00049,2026-10-04,SME,Trade,Kisumu,General working capital facility,General working capital to support day-to-day operations; no specific green use,Cash Deposit,KES,20076000.0,6months
+LN-2026-00050,2026-02-02,SME,Agriculture,Uasin Gishu,Agroforestry and soil restoration programme,"Establish agroforestry, restore degraded land and implement soil conservation",Receivables,KES,5191000.0,180months
+LN-2022-00051,2026-02-06,Retail,Hospitality,Nyeri,Hotel solar water heating installation,Install solar thermal water heating and energy-efficient equipment,Land & Building,KES,25132000.0,120months
+LN-2023-00052,2023-05-08,SME,Energy,Kiambu,Natural gas distribution network,Expansion of natural gas pipeline and associated fossil fuel infrastructure,Receivables,KES,56347000.0,24months
+LN-2024-00053,2022-08-09,Retail,Energy,Kakamega,Utility-scale solar photovoltaic project,Development and operation of a 25 MW solar photovoltaic power plant,Land & Building,KES,66685000.0,180months
+LN-2025-00054,2024-09-01,SME,Transport,Kilifi,Rail freight electrification upgrade,Electrification of rail freight operations and associated infrastructure,Vehicle,KES,56551000.0,120months
+LN-2026-00055,2023-12-18,SME,Real Estate,Laikipia,Green commercial building retrofit,"Retrofit of building envelope, efficient HVAC, heat pumps and LED lighting",Receivables,KES,69238000.0,36months
+LN-2022-00056,2023-12-13,Corporate,Energy,Kisumu,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Land & Building,KES,115197000.0,12months
+LN-2023-00057,2023-08-09,Corporate,Public Infrastructure,Kakamega,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Cash Deposit,USD,506200.0,12months
+LN-2024-00058,2022-02-09,SME,Transport,Nakuru,Electric bus fleet financing,Acquisition of electric buses and installation of charging infrastructure,Equipment,USD,472800.0,12months
+LN-2025-00059,2025-05-04,SME,Water & Sanitation,Meru,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Cash Deposit,KES,13918000.0,36months
+LN-2026-00060,2024-03-19,SME,Hospitality,Turkana,Hotel solar water heating installation,Install solar thermal water heating and energy-efficient equipment,Land & Building,KES,42714000.0,240months
+LN-2022-00061,2026-06-30,SME,Energy,Garissa,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Equipment,KES,59263000.0,120months
+LN-2023-00062,2022-09-24,SME,Real Estate,Mombasa,Green commercial building retrofit,"Retrofit of building envelope, efficient HVAC, heat pumps and LED lighting",Guarantee,KES,38062000.0,24months
+LN-2024-00063,2022-10-18,SME,Real Estate,Kisumu,Green commercial building retrofit,"Retrofit of building envelope, efficient HVAC, heat pumps and LED lighting",Land & Building,KES,25803000.0,6months
+LN-2025-00064,2023-10-29,Retail,Manufacturing,Nairobi,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Guarantee,KES,53666000.0,18months
+LN-2026-00065,2024-11-28,SME,Real Estate,Meru,Green commercial building retrofit,"Retrofit of building envelope, efficient HVAC, heat pumps and LED lighting",Cash Deposit,KES,7678000.0,60months
+LN-2022-00066,2023-09-26,SME,Agriculture,Garissa,Solar-powered irrigation pumps for smallholder farms,Purchase and installation of solar photovoltaic irrigation pumps and drip irrigation systems,Cash Deposit,KES,10251000.0,18months
+LN-2023-00067,2023-08-17,Retail,Agriculture,Kakamega,Climate-smart dairy production facility,"Investment in biogas digesters, manure management and energy-efficient milk cooling",Equipment,KES,77252000.0,60months
+LN-2024-00068,2026-08-11,SME,Agriculture,Garissa,Climate-smart dairy production facility,"Investment in biogas digesters, manure management and energy-efficient milk cooling",Vehicle,USD,458100.0,6months
+LN-2025-00069,2024-03-11,Corporate,Transport,Kilifi,Electric bus fleet financing,Acquisition of electric buses and installation of charging infrastructure,Unsecured,KES,630211000.0,120months
+LN-2026-00070,2023-04-11,Retail,Manufacturing,Laikipia,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Unsecured,KES,66249000.0,24months
+LN-2022-00071,2023-04-02,Retail,Energy,Kajiado,Natural gas distribution network,Expansion of natural gas pipeline and associated fossil fuel infrastructure,Land & Building,KES,38333000.0,60months
+LN-2023-00072,2025-06-08,Corporate,Energy,Uasin Gishu,Natural gas distribution network,Expansion of natural gas pipeline and associated fossil fuel infrastructure,Unsecured,KES,182779000.0,60months
+LN-2024-00073,2022-05-19,SME,Transport,Kajiado,Diesel truck fleet expansion,Purchase of new diesel-powered heavy goods vehicles,Unsecured,KES,76746000.0,60months
+LN-2025-00074,2022-06-18,Retail,Agriculture,Mombasa,Climate-smart dairy production facility,"Investment in biogas digesters, manure management and energy-efficient milk cooling",Vehicle,KES,38877000.0,84months
+LN-2026-00075,2025-05-17,Retail,Real Estate,Turkana,Standard residential mortgage,Purchase of residential property; no documented energy performance information,Guarantee,KES,26180000.0,6months
+LN-2022-00076,2022-12-21,SME,Transport,Kisumu,Electric bus fleet financing,Acquisition of electric buses and installation of charging infrastructure,Vehicle,KES,49339000.0,36months
+LN-2023-00077,2024-08-15,SME,Hospitality,Turkana,Hotel solar water heating installation,Install solar thermal water heating and energy-efficient equipment,Land & Building,KES,72848000.0,6months
+LN-2024-00078,2022-11-06,SME,Real Estate,Kisumu,Green commercial building retrofit,"Retrofit of building envelope, efficient HVAC, heat pumps and LED lighting",Receivables,KES,64535000.0,180months
+LN-2025-00079,2024-05-12,Corporate,Water & Sanitation,Uasin Gishu,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Land & Building,KES,285404000.0,120months
+LN-2026-00080,2025-06-13,Retail,Manufacturing,Mombasa,Energy-efficient industrial motor replacement,Replace inefficient motors with high-efficiency motors and variable speed drives,Land & Building,KES,53414000.0,60months
+LN-2022-00081,2022-09-03,Retail,Hospitality,Nyeri,Hotel solar water heating installation,Install solar thermal water heating and energy-efficient equipment,Equipment,KES,55324000.0,240months
+LN-2023-00082,2024-10-19,SME,Water & Sanitation,Kilifi,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Vehicle,USD,57000.0,180months
+LN-2024-00083,2025-08-18,Corporate,Energy,Kisumu,Utility-scale solar photovoltaic project,Development and operation of a 25 MW solar photovoltaic power plant,Receivables,KES,34716000.0,240months
+LN-2025-00084,2023-12-29,SME,Water & Sanitation,Kisumu,Municipal wastewater treatment upgrade,Upgrade wastewater treatment plant and reuse treated water for irrigation,Receivables,KES,42116000.0,24months
+LN-2026-00085,2022-11-26,Corporate,Manufacturing,Garissa,Energy-efficient industrial motor replacement,Replace inefficient motors with high-efficiency motors and variable speed drives,Vehicle,KES,100785000.0,180months
+LN-2022-00086,2023-08-01,SME,Manufacturing,Nairobi,Energy-efficient industrial motor replacement,Replace inefficient motors with high-efficiency motors and variable speed drives,Receivables,KES,9013000.0,24months
+LN-2023-00087,2022-11-03,Corporate,Energy,Uasin Gishu,Mini-grid battery storage project,Deploy battery energy storage integrated with renewable mini-grid generation,Guarantee,KES,117521000.0,84months
+LN-2024-00088,2024-10-25,SME,Transport,Kajiado,Electric bus fleet financing,Acquisition of electric buses and installation of charging infrastructure,Guarantee,KES,78654000.0,18months
+LN-2025-00089,2026-09-28,SME,Agriculture,Kilifi,Commercial grain storage facility,Construction of energy-efficient grain storage with solar rooftop system,Land & Building,KES,29647000.0,48months
+LN-2026-00090,2024-10-13,Corporate,Transport,Mombasa,Diesel truck fleet expansion,Purchase of new diesel-powered heavy goods vehicles,Land & Building,KES,387368000.0,18months
+LN-2022-00091,2023-05-31,SME,Agriculture,Meru,Climate-smart dairy production facility,"Investment in biogas digesters, manure management and energy-efficient milk cooling",Receivables,KES,81488000.0,12months
+LN-2023-00092,2022-02-09,Retail,Manufacturing,Kakamega,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Receivables,KES,41125000.0,60months
+LN-2024-00093,2024-03-28,SME,Manufacturing,Kilifi,Energy-efficient industrial motor replacement,Replace inefficient motors with high-efficiency motors and variable speed drives,Unsecured,KES,7261000.0,12months
+LN-2025-00094,2025-10-01,SME,Manufacturing,Kajiado,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Receivables,USD,319200.0,120months
+LN-2026-00095,2025-03-20,Corporate,Agriculture,Garissa,Climate-smart dairy production facility,"Investment in biogas digesters, manure management and energy-efficient milk cooling",Equipment,KES,610085000.0,84months
+LN-2022-00096,2024-05-08,Corporate,Public Infrastructure,Nyeri,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Cash Deposit,KES,375049000.0,84months
+LN-2023-00097,2024-08-06,SME,Hospitality,Garissa,Hotel solar water heating installation,Install solar thermal water heating and energy-efficient equipment,Guarantee,KES,22876000.0,18months
+LN-2024-00098,2024-04-08,SME,Trade,Kajiado,General working capital facility,General working capital to support day-to-day operations; no specific green use,Vehicle,KES,28350000.0,240months
+LN-2025-00099,2024-08-11,SME,Hospitality,Mombasa,Hotel solar water heating installation,Install solar thermal water heating and energy-efficient equipment,Guarantee,KES,37448000.0,12months
+LN-2026-00100,2024-06-30,SME,Real Estate,Uasin Gishu,Standard residential mortgage,Purchase of residential property; no documented energy performance information,Land & Building,KES,2082000.0,120months
+LN-2022-00101,2023-09-29,SME,Energy,Machakos,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Land & Building,KES,76200000.0,24months
+LN-2023-00102,2025-12-17,SME,Manufacturing,Nyeri,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Equipment,KES,12136000.0,6months
+LN-2024-00103,2023-06-13,SME,Manufacturing,Kajiado,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Unsecured,KES,9452000.0,6months
+LN-2025-00104,2024-08-27,SME,Energy,Nairobi,Mini-grid battery storage project,Deploy battery energy storage integrated with renewable mini-grid generation,Unsecured,USD,440200.0,36months
+LN-2026-00105,2022-07-28,Retail,Manufacturing,Turkana,Energy-efficient industrial motor replacement,Replace inefficient motors with high-efficiency motors and variable speed drives,Unsecured,KES,56136000.0,120months
+LN-2022-00106,2023-05-08,Retail,Transport,Meru,Rail freight electrification upgrade,Electrification of rail freight operations and associated infrastructure,Receivables,KES,61863000.0,60months
+LN-2023-00107,2026-07-01,SME,Agriculture,Kilifi,Solar-powered irrigation pumps for smallholder farms,Purchase and installation of solar photovoltaic irrigation pumps and drip irrigation systems,Guarantee,KES,9381000.0,60months
+LN-2024-00108,2025-09-07,Retail,Energy,Garissa,Natural gas distribution network,Expansion of natural gas pipeline and associated fossil fuel infrastructure,Cash Deposit,KES,77882000.0,180months
+LN-2025-00109,2026-09-03,Retail,Agriculture,Kakamega,Solar-powered irrigation pumps for smallholder farms,Purchase and installation of solar photovoltaic irrigation pumps and drip irrigation systems,Land & Building,KES,3421000.0,6months
+LN-2026-00110,2023-02-07,SME,Manufacturing,Meru,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Receivables,KES,47274000.0,36months
+LN-2022-00111,2024-08-14,SME,Water & Sanitation,Uasin Gishu,Municipal wastewater treatment upgrade,Upgrade wastewater treatment plant and reuse treated water for irrigation,Vehicle,KES,70575000.0,60months
+LN-2023-00112,2023-10-12,SME,Manufacturing,Kiambu,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Land & Building,KES,68749000.0,120months
+LN-2024-00113,2026-08-13,SME,Water & Sanitation,Kiambu,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Land & Building,KES,81008000.0,240months
+LN-2025-00114,2023-07-09,Retail,Agriculture,Mombasa,Solar-powered irrigation pumps for smallholder farms,Purchase and installation of solar photovoltaic irrigation pumps and drip irrigation systems,Equipment,KES,24905000.0,180months
+LN-2026-00115,2024-12-24,SME,Transport,Kilifi,Diesel truck fleet expansion,Purchase of new diesel-powered heavy goods vehicles,Receivables,KES,21943000.0,24months
+LN-2022-00116,2024-06-20,Corporate,Real Estate,Nakuru,Green commercial building retrofit,"Retrofit of building envelope, efficient HVAC, heat pumps and LED lighting",Unsecured,KES,608940000.0,12months
+LN-2023-00117,2022-11-13,Retail,Energy,Kiambu,Natural gas distribution network,Expansion of natural gas pipeline and associated fossil fuel infrastructure,Cash Deposit,KES,4056000.0,36months
+LN-2024-00118,2022-10-16,SME,Manufacturing,Laikipia,Energy-efficient industrial motor replacement,Replace inefficient motors with high-efficiency motors and variable speed drives,Guarantee,KES,37124000.0,180months
+LN-2025-00119,2026-08-24,SME,Transport,Kajiado,Diesel truck fleet expansion,Purchase of new diesel-powered heavy goods vehicles,Cash Deposit,KES,75820000.0,240months
+LN-2026-00120,2026-10-03,Corporate,Energy,Kakamega,Utility-scale solar photovoltaic project,Development and operation of a 25 MW solar photovoltaic power plant,Cash Deposit,KES,488606000.0,48months
+LN-2022-00121,2026-01-19,Corporate,Manufacturing,Kiambu,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Land & Building,KES,581593000.0,48months
+LN-2023-00122,2026-04-08,Retail,Manufacturing,Kiambu,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Guarantee,KES,44223000.0,48months
+LN-2024-00123,2024-04-01,Corporate,Public Infrastructure,Machakos,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Guarantee,KES,503632000.0,120months
+LN-2025-00124,2023-07-07,Corporate,Real Estate,Garissa,Green commercial building retrofit,"Retrofit of building envelope, efficient HVAC, heat pumps and LED lighting",Receivables,KES,432787000.0,84months
+LN-2026-00125,2023-12-19,Retail,Manufacturing,Kakamega,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Unsecured,KES,8256000.0,24months
+LN-2022-00126,2023-10-16,SME,Agriculture,Meru,Commercial grain storage facility,Construction of energy-efficient grain storage with solar rooftop system,Cash Deposit,KES,63540000.0,84months
+LN-2023-00127,2023-10-27,Corporate,Transport,Uasin Gishu,Rail freight electrification upgrade,Electrification of rail freight operations and associated infrastructure,Equipment,KES,609434000.0,48months
+LN-2024-00128,2023-04-05,SME,Trade,Kajiado,General working capital facility,General working capital to support day-to-day operations; no specific green use,Cash Deposit,KES,20672000.0,36months
+LN-2025-00129,2022-02-25,Corporate,Real Estate,Nyeri,Green commercial building retrofit,"Retrofit of building envelope, efficient HVAC, heat pumps and LED lighting",Equipment,USD,4166000.0,12months
+LN-2026-00130,2022-08-03,SME,Manufacturing,Kajiado,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Guarantee,KES,13241000.0,84months
+LN-2022-00131,2025-07-30,SME,Trade,Nairobi,General working capital facility,General working capital to support day-to-day operations; no specific green use,Receivables,KES,51048000.0,24months
+LN-2023-00132,2022-11-10,SME,Transport,Kakamega,Diesel truck fleet expansion,Purchase of new diesel-powered heavy goods vehicles,Cash Deposit,KES,74369000.0,120months
+LN-2024-00133,2022-03-20,SME,Water & Sanitation,Laikipia,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Guarantee,KES,26550000.0,48months
+LN-2025-00134,2022-12-10,SME,Public Infrastructure,Kisumu,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Vehicle,KES,66135000.0,24months
+LN-2026-00135,2023-07-15,Corporate,Energy,Kajiado,Utility-scale solar photovoltaic project,Development and operation of a 25 MW solar photovoltaic power plant,Equipment,KES,329476000.0,24months
+LN-2022-00136,2026-08-28,SME,Trade,Kakamega,General working capital facility,General working capital to support day-to-day operations; no specific green use,Cash Deposit,USD,95700.0,120months
+LN-2023-00137,2026-06-24,Retail,Real Estate,Turkana,Standard residential mortgage,Purchase of residential property; no documented energy performance information,Vehicle,KES,19713000.0,24months
+LN-2024-00138,2022-01-25,SME,Energy,Laikipia,Natural gas distribution network,Expansion of natural gas pipeline and associated fossil fuel infrastructure,Land & Building,KES,11422000.0,36months
+LN-2025-00139,2022-02-01,Corporate,Agriculture,Laikipia,Climate-smart dairy production facility,"Investment in biogas digesters, manure management and energy-efficient milk cooling",Unsecured,USD,663200.0,240months
+LN-2026-00140,2025-03-31,SME,Trade,Nairobi,General working capital facility,General working capital to support day-to-day operations; no specific green use,Receivables,KES,43161000.0,84months
+LN-2022-00141,2026-06-12,SME,Public Infrastructure,Nairobi,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Land & Building,KES,49500000.0,84months
+LN-2023-00142,2025-04-29,SME,Agriculture,Kiambu,Commercial grain storage facility,Construction of energy-efficient grain storage with solar rooftop system,Land & Building,KES,17181000.0,240months
+LN-2024-00143,2026-02-21,SME,Energy,Kakamega,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Equipment,USD,468300.0,12months
+LN-2025-00144,2025-11-08,Corporate,Energy,Machakos,Utility-scale solar photovoltaic project,Development and operation of a 25 MW solar photovoltaic power plant,Equipment,KES,482428000.0,180months
+LN-2026-00145,2025-12-16,SME,Hospitality,Garissa,Hotel solar water heating installation,Install solar thermal water heating and energy-efficient equipment,Receivables,KES,10738000.0,180months
+LN-2022-00146,2022-08-18,Corporate,Real Estate,Nairobi,Standard residential mortgage,Purchase of residential property; no documented energy performance information,Unsecured,KES,603495000.0,12months
+LN-2023-00147,2022-05-22,Corporate,Transport,Kisumu,Electric bus fleet financing,Acquisition of electric buses and installation of charging infrastructure,Equipment,KES,201209000.0,18months
+LN-2024-00148,2023-11-27,Corporate,Energy,Nakuru,Natural gas distribution network,Expansion of natural gas pipeline and associated fossil fuel infrastructure,Guarantee,KES,321671000.0,84months
+LN-2025-00149,2024-06-08,SME,Transport,Nairobi,Rail freight electrification upgrade,Electrification of rail freight operations and associated infrastructure,Guarantee,KES,81239000.0,36months
+LN-2026-00150,2025-03-06,SME,Public Infrastructure,Mombasa,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Cash Deposit,USD,188700.0,240months
+LN-2022-00151,2026-08-08,SME,Transport,Nyeri,Electric bus fleet financing,Acquisition of electric buses and installation of charging infrastructure,Vehicle,KES,2357000.0,18months
+LN-2023-00152,2026-06-07,SME,Energy,Nakuru,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Guarantee,KES,47303000.0,180months
+LN-2024-00153,2022-09-17,Retail,Energy,Meru,Mini-grid battery storage project,Deploy battery energy storage integrated with renewable mini-grid generation,Guarantee,KES,9225000.0,36months
+LN-2025-00154,2025-01-14,Retail,Manufacturing,Nyeri,Energy-efficient industrial motor replacement,Replace inefficient motors with high-efficiency motors and variable speed drives,Land & Building,KES,12144000.0,84months
+LN-2026-00155,2025-08-03,SME,Transport,Machakos,Rail freight electrification upgrade,Electrification of rail freight operations and associated infrastructure,Vehicle,KES,82138000.0,180months
+LN-2022-00156,2024-01-04,SME,Agriculture,Kilifi,Solar-powered irrigation pumps for smallholder farms,Purchase and installation of solar photovoltaic irrigation pumps and drip irrigation systems,Cash Deposit,KES,50765000.0,180months
+LN-2023-00157,2022-11-14,Retail,Agriculture,Kilifi,Solar-powered irrigation pumps for smallholder farms,Purchase and installation of solar photovoltaic irrigation pumps and drip irrigation systems,Land & Building,KES,68420000.0,180months
+LN-2024-00158,2026-06-21,SME,Energy,Kilifi,Natural gas distribution network,Expansion of natural gas pipeline and associated fossil fuel infrastructure,Equipment,KES,39861000.0,36months
+LN-2025-00159,2025-01-15,SME,Energy,Turkana,Mini-grid battery storage project,Deploy battery energy storage integrated with renewable mini-grid generation,Receivables,KES,1762000.0,12months
+LN-2026-00160,2025-10-05,SME,Water & Sanitation,Uasin Gishu,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Vehicle,KES,9500000.0,18months
+LN-2022-00161,2023-05-19,Corporate,Manufacturing,Kisumu,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Unsecured,KES,519557000.0,60months
+LN-2023-00162,2025-12-22,SME,Agriculture,Kiambu,Agroforestry and soil restoration programme,"Establish agroforestry, restore degraded land and implement soil conservation",Land & Building,KES,19966000.0,48months
+LN-2024-00163,2023-08-08,Retail,Manufacturing,Turkana,Energy-efficient industrial motor replacement,Replace inefficient motors with high-efficiency motors and variable speed drives,Unsecured,USD,397000.0,240months
+LN-2025-00164,2024-07-17,SME,Agriculture,Nairobi,Agroforestry and soil restoration programme,"Establish agroforestry, restore degraded land and implement soil conservation",Cash Deposit,KES,73791000.0,48months
+LN-2026-00165,2025-08-11,Corporate,Trade,Kajiado,General working capital facility,General working capital to support day-to-day operations; no specific green use,Cash Deposit,KES,272871000.0,36months
+LN-2022-00166,2024-11-21,Retail,Energy,Meru,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Land & Building,KES,31962000.0,84months
+LN-2023-00167,2026-06-10,Retail,Agriculture,Kakamega,Solar-powered irrigation pumps for smallholder farms,Purchase and installation of solar photovoltaic irrigation pumps and drip irrigation systems,Vehicle,KES,55501000.0,18months
+LN-2024-00168,2024-01-16,SME,Agriculture,Machakos,Agroforestry and soil restoration programme,"Establish agroforestry, restore degraded land and implement soil conservation",Receivables,KES,73770000.0,12months
+LN-2025-00169,2023-04-25,Corporate,Energy,Nakuru,Utility-scale solar photovoltaic project,Development and operation of a 25 MW solar photovoltaic power plant,Cash Deposit,KES,167113000.0,36months
+LN-2026-00170,2024-03-05,SME,Real Estate,Meru,Green commercial building retrofit,"Retrofit of building envelope, efficient HVAC, heat pumps and LED lighting",Receivables,USD,156200.0,24months
+LN-2022-00171,2026-10-07,SME,Agriculture,Mombasa,Agroforestry and soil restoration programme,"Establish agroforestry, restore degraded land and implement soil conservation",Guarantee,USD,534300.0,120months
+LN-2023-00172,2025-07-29,Retail,Energy,Kisumu,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Vehicle,KES,9172000.0,60months
+LN-2024-00173,2026-03-23,SME,Hospitality,Nairobi,Hotel solar water heating installation,Install solar thermal water heating and energy-efficient equipment,Unsecured,KES,50628000.0,36months
+LN-2025-00174,2022-04-27,Corporate,Energy,Kilifi,Mini-grid battery storage project,Deploy battery energy storage integrated with renewable mini-grid generation,Receivables,KES,101843000.0,18months
+LN-2026-00175,2022-12-03,SME,Agriculture,Uasin Gishu,Agroforestry and soil restoration programme,"Establish agroforestry, restore degraded land and implement soil conservation",Receivables,KES,26551000.0,120months
+LN-2022-00176,2025-12-14,Retail,Public Infrastructure,Turkana,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Cash Deposit,KES,12443000.0,24months
+LN-2023-00177,2026-05-21,SME,Manufacturing,Kajiado,Energy-efficient industrial motor replacement,Replace inefficient motors with high-efficiency motors and variable speed drives,Guarantee,KES,14279000.0,48months
+LN-2024-00178,2026-05-31,Corporate,Trade,Kajiado,General working capital facility,General working capital to support day-to-day operations; no specific green use,Unsecured,KES,190790000.0,240months
+LN-2025-00179,2024-10-07,SME,Energy,Nairobi,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Vehicle,KES,10038000.0,180months
+LN-2026-00180,2022-09-26,Retail,Energy,Meru,Utility-scale solar photovoltaic project,Development and operation of a 25 MW solar photovoltaic power plant,Land & Building,KES,2042000.0,84months
+LN-2022-00181,2025-05-25,SME,Energy,Kilifi,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Receivables,USD,115800.0,12months
+LN-2023-00182,2022-04-07,SME,Real Estate,Laikipia,Green commercial building retrofit,"Retrofit of building envelope, efficient HVAC, heat pumps and LED lighting",Unsecured,KES,4774000.0,12months
+LN-2024-00183,2024-01-22,Retail,Water & Sanitation,Turkana,Municipal wastewater treatment upgrade,Upgrade wastewater treatment plant and reuse treated water for irrigation,Guarantee,KES,57941000.0,48months
+LN-2025-00184,2024-10-31,Retail,Trade,Nairobi,General working capital facility,General working capital to support day-to-day operations; no specific green use,Guarantee,KES,33610000.0,24months
+LN-2026-00185,2025-12-20,Retail,Real Estate,Laikipia,Standard residential mortgage,Purchase of residential property; no documented energy performance information,Unsecured,KES,43009000.0,12months
+LN-2022-00186,2023-07-11,SME,Energy,Laikipia,Utility-scale solar photovoltaic project,Development and operation of a 25 MW solar photovoltaic power plant,Land & Building,KES,74407000.0,6months
+LN-2023-00187,2025-10-19,Corporate,Water & Sanitation,Kisumu,Municipal wastewater treatment upgrade,Upgrade wastewater treatment plant and reuse treated water for irrigation,Equipment,KES,35911000.0,60months
+LN-2024-00188,2026-01-29,SME,Transport,Kakamega,Diesel truck fleet expansion,Purchase of new diesel-powered heavy goods vehicles,Equipment,KES,15632000.0,18months
+LN-2025-00189,2026-04-05,SME,Energy,Turkana,Natural gas distribution network,Expansion of natural gas pipeline and associated fossil fuel infrastructure,Equipment,KES,21386000.0,240months
+LN-2026-00190,2023-02-19,Retail,Trade,Nakuru,General working capital facility,General working capital to support day-to-day operations; no specific green use,Vehicle,KES,48662000.0,240months
+LN-2022-00191,2026-07-19,SME,Public Infrastructure,Nairobi,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Vehicle,KES,4424000.0,84months
+LN-2023-00192,2023-12-30,SME,Agriculture,Meru,Agroforestry and soil restoration programme,"Establish agroforestry, restore degraded land and implement soil conservation",Vehicle,USD,245500.0,180months
+LN-2024-00193,2026-06-09,Corporate,Manufacturing,Meru,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Receivables,KES,73273000.0,24months
+LN-2025-00194,2024-07-05,SME,Trade,Machakos,General working capital facility,General working capital to support day-to-day operations; no specific green use,Vehicle,KES,70886000.0,180months
+LN-2026-00195,2022-07-06,SME,Real Estate,Turkana,Standard residential mortgage,Purchase of residential property; no documented energy performance information,Land & Building,KES,78630000.0,36months
+LN-2022-00196,2022-04-01,Retail,Energy,Kajiado,Mini-grid battery storage project,Deploy battery energy storage integrated with renewable mini-grid generation,Cash Deposit,KES,8650000.0,6months
+LN-2023-00197,2026-01-04,Retail,Trade,Garissa,General working capital facility,General working capital to support day-to-day operations; no specific green use,Cash Deposit,KES,76750000.0,24months
+LN-2024-00198,2026-01-16,SME,Water & Sanitation,Mombasa,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Unsecured,KES,83269000.0,240months
+LN-2025-00199,2023-07-16,Corporate,Energy,Garissa,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Vehicle,KES,508425000.0,6months
+LN-2026-00200,2025-11-04,SME,Public Infrastructure,Uasin Gishu,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Vehicle,KES,54700000.0,12months
+LN-2022-00201,2024-12-14,Corporate,Water & Sanitation,Nakuru,Municipal wastewater treatment upgrade,Upgrade wastewater treatment plant and reuse treated water for irrigation,Vehicle,KES,94383000.0,120months
+LN-2023-00202,2025-09-25,SME,Hospitality,Kisumu,Hotel solar water heating installation,Install solar thermal water heating and energy-efficient equipment,Unsecured,KES,45682000.0,36months
+LN-2024-00203,2023-07-20,Retail,Trade,Kisumu,General working capital facility,General working capital to support day-to-day operations; no specific green use,Unsecured,KES,72929000.0,48months
+LN-2025-00204,2024-06-18,SME,Energy,Kiambu,Utility-scale solar photovoltaic project,Development and operation of a 25 MW solar photovoltaic power plant,Unsecured,KES,39472000.0,24months
+LN-2026-00205,2025-10-04,Retail,Manufacturing,Kajiado,Energy-efficient industrial motor replacement,Replace inefficient motors with high-efficiency motors and variable speed drives,Unsecured,KES,54453000.0,12months
+LN-2022-00206,2023-11-05,SME,Manufacturing,Nyeri,Energy-efficient industrial motor replacement,Replace inefficient motors with high-efficiency motors and variable speed drives,Guarantee,KES,22833000.0,48months
+LN-2023-00207,2022-04-17,Corporate,Real Estate,Turkana,Green commercial building retrofit,"Retrofit of building envelope, efficient HVAC, heat pumps and LED lighting",Land & Building,KES,314797000.0,48months
+LN-2024-00208,2022-09-02,SME,Transport,Kakamega,Diesel truck fleet expansion,Purchase of new diesel-powered heavy goods vehicles,Vehicle,KES,35581000.0,120months
+LN-2025-00209,2024-11-23,SME,Transport,Kiambu,Rail freight electrification upgrade,Electrification of rail freight operations and associated infrastructure,Guarantee,KES,31397000.0,84months
+LN-2026-00210,2023-02-11,Corporate,Real Estate,Kiambu,Standard residential mortgage,Purchase of residential property; no documented energy performance information,Vehicle,KES,243224000.0,6months
+LN-2022-00211,2025-07-13,SME,Trade,Mombasa,General working capital facility,General working capital to support day-to-day operations; no specific green use,Receivables,KES,32410000.0,18months
+LN-2023-00212,2023-07-28,SME,Public Infrastructure,Laikipia,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Receivables,KES,58367000.0,120months
+LN-2024-00213,2023-02-17,Corporate,Energy,Nakuru,Mini-grid battery storage project,Deploy battery energy storage integrated with renewable mini-grid generation,Land & Building,KES,617167000.0,240months
+LN-2025-00214,2023-06-04,Corporate,Trade,Kisumu,General working capital facility,General working capital to support day-to-day operations; no specific green use,Equipment,KES,596295000.0,48months
+LN-2026-00215,2026-02-03,SME,Public Infrastructure,Mombasa,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Guarantee,KES,28079000.0,12months
+LN-2022-00216,2024-04-21,SME,Water & Sanitation,Kilifi,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Vehicle,KES,45628000.0,60months
+LN-2023-00217,2026-08-08,Retail,Transport,Turkana,Electric bus fleet financing,Acquisition of electric buses and installation of charging infrastructure,Guarantee,KES,55557000.0,12months
+LN-2024-00218,2026-01-24,Corporate,Transport,Kakamega,Electric bus fleet financing,Acquisition of electric buses and installation of charging infrastructure,Unsecured,USD,4034000.0,6months
+LN-2025-00219,2024-08-25,SME,Water & Sanitation,Nakuru,Municipal wastewater treatment upgrade,Upgrade wastewater treatment plant and reuse treated water for irrigation,Land & Building,KES,53890000.0,24months
+LN-2026-00220,2024-07-21,SME,Agriculture,Mombasa,Agroforestry and soil restoration programme,"Establish agroforestry, restore degraded land and implement soil conservation",Vehicle,KES,24671000.0,24months
+LN-2022-00221,2022-11-06,Corporate,Energy,Kakamega,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Equipment,KES,137944000.0,18months
+LN-2023-00222,2025-07-10,SME,Agriculture,Nakuru,Agroforestry and soil restoration programme,"Establish agroforestry, restore degraded land and implement soil conservation",Equipment,KES,59134000.0,6months
+LN-2024-00223,2024-05-30,SME,Agriculture,Kajiado,Solar-powered irrigation pumps for smallholder farms,Purchase and installation of solar photovoltaic irrigation pumps and drip irrigation systems,Land & Building,KES,11446000.0,48months
+LN-2025-00224,2026-02-15,SME,Energy,Nakuru,Natural gas distribution network,Expansion of natural gas pipeline and associated fossil fuel infrastructure,Land & Building,KES,52319000.0,120months
+LN-2026-00225,2025-01-18,SME,Agriculture,Kajiado,Commercial grain storage facility,Construction of energy-efficient grain storage with solar rooftop system,Land & Building,KES,61754000.0,180months
+LN-2022-00226,2022-06-16,SME,Public Infrastructure,Kakamega,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Cash Deposit,KES,7411000.0,240months
+LN-2023-00227,2024-07-04,SME,Real Estate,Nairobi,Standard residential mortgage,Purchase of residential property; no documented energy performance information,Unsecured,KES,11895000.0,84months
+LN-2024-00228,2026-06-26,SME,Manufacturing,Kiambu,Energy-efficient industrial motor replacement,Replace inefficient motors with high-efficiency motors and variable speed drives,Land & Building,KES,81515000.0,84months
+LN-2025-00229,2022-10-24,SME,Agriculture,Nakuru,Commercial grain storage facility,Construction of energy-efficient grain storage with solar rooftop system,Cash Deposit,KES,50565000.0,36months
+LN-2026-00230,2025-11-02,SME,Energy,Uasin Gishu,Mini-grid battery storage project,Deploy battery energy storage integrated with renewable mini-grid generation,Cash Deposit,KES,66577000.0,180months
+LN-2022-00231,2026-10-11,SME,Real Estate,Kakamega,Standard residential mortgage,Purchase of residential property; no documented energy performance information,Unsecured,KES,80426000.0,12months
+LN-2023-00232,2025-10-23,Corporate,Agriculture,Mombasa,Agroforestry and soil restoration programme,"Establish agroforestry, restore degraded land and implement soil conservation",Receivables,KES,170672000.0,24months
+LN-2024-00233,2025-06-17,Retail,Water & Sanitation,Machakos,Municipal wastewater treatment upgrade,Upgrade wastewater treatment plant and reuse treated water for irrigation,Vehicle,KES,8305000.0,12months
+LN-2025-00234,2024-10-29,SME,Manufacturing,Kisumu,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Guarantee,KES,52470000.0,18months
+LN-2026-00235,2022-10-21,SME,Trade,Turkana,General working capital facility,General working capital to support day-to-day operations; no specific green use,Land & Building,KES,48130000.0,60months
+LN-2022-00236,2022-10-27,Retail,Water & Sanitation,Nyeri,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Cash Deposit,KES,48763000.0,120months
+LN-2023-00237,2024-04-12,Corporate,Water & Sanitation,Machakos,Municipal wastewater treatment upgrade,Upgrade wastewater treatment plant and reuse treated water for irrigation,Unsecured,KES,343530000.0,240months
+LN-2024-00238,2024-03-26,Retail,Manufacturing,Laikipia,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Cash Deposit,KES,64993000.0,36months
+LN-2025-00239,2026-05-30,SME,Real Estate,Kakamega,Standard residential mortgage,Purchase of residential property; no documented energy performance information,Guarantee,KES,41960000.0,18months
+LN-2026-00240,2025-10-30,SME,Trade,Kiambu,General working capital facility,General working capital to support day-to-day operations; no specific green use,Vehicle,KES,51066000.0,120months
+LN-2022-00241,2022-09-01,Corporate,Energy,Kakamega,Utility-scale solar photovoltaic project,Development and operation of a 25 MW solar photovoltaic power plant,Unsecured,KES,84869000.0,60months
+LN-2023-00242,2026-06-18,Retail,Agriculture,Turkana,Agroforestry and soil restoration programme,"Establish agroforestry, restore degraded land and implement soil conservation",Guarantee,KES,10175000.0,240months
+LN-2024-00243,2025-06-16,SME,Agriculture,Garissa,Agroforestry and soil restoration programme,"Establish agroforestry, restore degraded land and implement soil conservation",Land & Building,KES,56004000.0,36months
+LN-2025-00244,2022-06-03,SME,Energy,Kajiado,Natural gas distribution network,Expansion of natural gas pipeline and associated fossil fuel infrastructure,Vehicle,KES,35727000.0,48months
+LN-2026-00245,2026-06-01,SME,Agriculture,Nakuru,Solar-powered irrigation pumps for smallholder farms,Purchase and installation of solar photovoltaic irrigation pumps and drip irrigation systems,Land & Building,KES,57137000.0,60months
+LN-2022-00246,2025-09-17,Corporate,Energy,Nairobi,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Equipment,KES,222195000.0,120months
+LN-2023-00247,2025-07-15,SME,Manufacturing,Uasin Gishu,Energy-efficient industrial motor replacement,Replace inefficient motors with high-efficiency motors and variable speed drives,Guarantee,KES,64875000.0,36months
+LN-2024-00248,2026-04-22,Corporate,Water & Sanitation,Kakamega,Municipal wastewater treatment upgrade,Upgrade wastewater treatment plant and reuse treated water for irrigation,Equipment,KES,181683000.0,6months
+LN-2025-00249,2025-10-23,Corporate,Energy,Nairobi,Natural gas distribution network,Expansion of natural gas pipeline and associated fossil fuel infrastructure,Receivables,KES,209870000.0,36months
+LN-2026-00250,2023-09-30,SME,Manufacturing,Meru,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Unsecured,KES,13608000.0,24months
+LN-2022-00251,2026-08-10,SME,Hospitality,Machakos,Hotel solar water heating installation,Install solar thermal water heating and energy-efficient equipment,Guarantee,KES,79587000.0,240months
+LN-2023-00252,2022-09-16,SME,Energy,Kilifi,Mini-grid battery storage project,Deploy battery energy storage integrated with renewable mini-grid generation,Receivables,KES,37362000.0,24months
+LN-2024-00253,2025-07-14,SME,Transport,Mombasa,Rail freight electrification upgrade,Electrification of rail freight operations and associated infrastructure,Unsecured,KES,62091000.0,24months
+LN-2025-00254,2023-11-02,Corporate,Energy,Kisumu,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Receivables,KES,363022000.0,6months
+LN-2026-00255,2026-07-19,SME,Manufacturing,Machakos,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Cash Deposit,KES,66381000.0,24months
+LN-2022-00256,2026-06-27,Retail,Agriculture,Kajiado,Agroforestry and soil restoration programme,"Establish agroforestry, restore degraded land and implement soil conservation",Unsecured,KES,40877000.0,60months
+LN-2023-00257,2022-09-02,SME,Agriculture,Meru,Climate-smart dairy production facility,"Investment in biogas digesters, manure management and energy-efficient milk cooling",Cash Deposit,USD,645100.0,48months
+LN-2024-00258,2023-10-21,Corporate,Manufacturing,Laikipia,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Land & Building,KES,468802000.0,36months
+LN-2025-00259,2026-01-21,SME,Manufacturing,Uasin Gishu,Energy-efficient industrial motor replacement,Replace inefficient motors with high-efficiency motors and variable speed drives,Receivables,KES,10291000.0,180months
+LN-2026-00260,2026-07-23,SME,Water & Sanitation,Turkana,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Cash Deposit,KES,72333000.0,60months
+LN-2022-00261,2026-03-17,SME,Manufacturing,Machakos,Energy-efficient industrial motor replacement,Replace inefficient motors with high-efficiency motors and variable speed drives,Equipment,KES,10583000.0,48months
+LN-2023-00262,2025-01-19,Corporate,Water & Sanitation,Kiambu,Municipal wastewater treatment upgrade,Upgrade wastewater treatment plant and reuse treated water for irrigation,Cash Deposit,KES,385662000.0,12months
+LN-2024-00263,2022-02-26,SME,Hospitality,Kajiado,Hotel solar water heating installation,Install solar thermal water heating and energy-efficient equipment,Unsecured,KES,1293000.0,240months
+LN-2025-00264,2025-04-15,SME,Energy,Nakuru,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Cash Deposit,KES,38753000.0,18months
+LN-2026-00265,2025-06-18,Corporate,Energy,Kilifi,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Receivables,KES,197620000.0,240months
+LN-2022-00266,2025-12-15,Corporate,Public Infrastructure,Kajiado,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Cash Deposit,KES,302388000.0,240months
+LN-2023-00267,2023-07-06,SME,Transport,Kilifi,Rail freight electrification upgrade,Electrification of rail freight operations and associated infrastructure,Land & Building,KES,25838000.0,84months
+LN-2024-00268,2024-02-14,SME,Trade,Kisumu,General working capital facility,General working capital to support day-to-day operations; no specific green use,Land & Building,KES,78088000.0,180months
+LN-2025-00269,2025-07-15,SME,Water & Sanitation,Kisumu,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Land & Building,KES,9622000.0,6months
+LN-2026-00270,2025-09-29,Retail,Water & Sanitation,Kiambu,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Cash Deposit,KES,84749000.0,12months
+LN-2022-00271,2022-03-19,SME,Transport,Meru,Rail freight electrification upgrade,Electrification of rail freight operations and associated infrastructure,Receivables,KES,24311000.0,6months
+LN-2023-00272,2026-03-19,Corporate,Energy,Uasin Gishu,Mini-grid battery storage project,Deploy battery energy storage integrated with renewable mini-grid generation,Equipment,KES,545288000.0,120months
+LN-2024-00273,2022-03-17,SME,Agriculture,Kajiado,Climate-smart dairy production facility,"Investment in biogas digesters, manure management and energy-efficient milk cooling",Guarantee,KES,84924000.0,48months
+LN-2025-00274,2022-07-06,SME,Agriculture,Nakuru,Commercial grain storage facility,Construction of energy-efficient grain storage with solar rooftop system,Receivables,KES,56667000.0,84months
+LN-2026-00275,2022-08-27,SME,Hospitality,Nakuru,Hotel solar water heating installation,Install solar thermal water heating and energy-efficient equipment,Receivables,KES,7915000.0,36months
+LN-2022-00276,2025-02-11,Corporate,Manufacturing,Kilifi,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Guarantee,KES,583895000.0,240months
+LN-2023-00277,2026-02-20,SME,Water & Sanitation,Kiambu,Municipal wastewater treatment upgrade,Upgrade wastewater treatment plant and reuse treated water for irrigation,Vehicle,KES,20660000.0,60months
+LN-2024-00278,2022-02-20,Corporate,Real Estate,Kilifi,Green commercial building retrofit,"Retrofit of building envelope, efficient HVAC, heat pumps and LED lighting",Unsecured,USD,767800.0,180months
+LN-2025-00279,2026-02-04,SME,Energy,Kakamega,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Vehicle,KES,17048000.0,48months
+LN-2026-00280,2025-09-21,SME,Manufacturing,Laikipia,Energy-efficient industrial motor replacement,Replace inefficient motors with high-efficiency motors and variable speed drives,Cash Deposit,USD,595600.0,36months
+LN-2022-00281,2023-05-21,Corporate,Manufacturing,Uasin Gishu,Energy-efficient industrial motor replacement,Replace inefficient motors with high-efficiency motors and variable speed drives,Guarantee,KES,31216000.0,240months
+LN-2023-00282,2025-02-22,SME,Hospitality,Kilifi,Hotel solar water heating installation,Install solar thermal water heating and energy-efficient equipment,Land & Building,KES,710000.0,48months
+LN-2024-00283,2022-10-01,SME,Water & Sanitation,Mombasa,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Equipment,KES,51602000.0,84months
+LN-2025-00284,2022-04-01,Retail,Transport,Nakuru,Diesel truck fleet expansion,Purchase of new diesel-powered heavy goods vehicles,Cash Deposit,KES,68176000.0,12months
+LN-2026-00285,2026-08-13,Retail,Agriculture,Garissa,Agroforestry and soil restoration programme,"Establish agroforestry, restore degraded land and implement soil conservation",Vehicle,KES,72237000.0,240months
+LN-2022-00286,2023-02-22,SME,Transport,Machakos,Rail freight electrification upgrade,Electrification of rail freight operations and associated infrastructure,Unsecured,KES,5100000.0,18months
+LN-2023-00287,2025-03-16,Retail,Transport,Nakuru,Rail freight electrification upgrade,Electrification of rail freight operations and associated infrastructure,Receivables,KES,78881000.0,6months
+LN-2024-00288,2025-11-02,Corporate,Water & Sanitation,Mombasa,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Vehicle,USD,3874600.0,180months
+LN-2025-00289,2026-01-20,SME,Public Infrastructure,Mombasa,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Unsecured,KES,71269000.0,84months
+LN-2026-00290,2025-05-06,SME,Transport,Kakamega,Electric bus fleet financing,Acquisition of electric buses and installation of charging infrastructure,Unsecured,USD,28100.0,84months
+LN-2022-00291,2024-03-09,Corporate,Real Estate,Nyeri,Standard residential mortgage,Purchase of residential property; no documented energy performance information,Unsecured,KES,88201000.0,18months
+LN-2023-00292,2022-12-20,Retail,Transport,Nakuru,Electric bus fleet financing,Acquisition of electric buses and installation of charging infrastructure,Guarantee,KES,43009000.0,6months
+LN-2024-00293,2024-08-02,Retail,Trade,Nyeri,General working capital facility,General working capital to support day-to-day operations; no specific green use,Unsecured,USD,412600.0,120months
+LN-2025-00294,2025-07-28,SME,Energy,Kajiado,Utility-scale solar photovoltaic project,Development and operation of a 25 MW solar photovoltaic power plant,Cash Deposit,KES,72383000.0,84months
+LN-2026-00295,2024-02-25,Retail,Energy,Kiambu,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Unsecured,USD,480800.0,24months
+LN-2022-00296,2022-09-29,Retail,Public Infrastructure,Garissa,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Receivables,KES,16610000.0,6months
+LN-2023-00297,2022-01-28,SME,Hospitality,Machakos,Hotel solar water heating installation,Install solar thermal water heating and energy-efficient equipment,Equipment,USD,464700.0,48months
+LN-2024-00298,2023-04-19,SME,Agriculture,Kiambu,Solar-powered irrigation pumps for smallholder farms,Purchase and installation of solar photovoltaic irrigation pumps and drip irrigation systems,Vehicle,KES,83322000.0,240months
+LN-2025-00299,2025-08-04,SME,Energy,Kisumu,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Guarantee,KES,4869000.0,84months
+LN-2026-00300,2024-12-06,Corporate,Energy,Meru,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Land & Building,KES,403670000.0,6months
+LN-2022-00301,2022-01-08,SME,Agriculture,Turkana,Solar-powered irrigation pumps for smallholder farms,Purchase and installation of solar photovoltaic irrigation pumps and drip irrigation systems,Cash Deposit,KES,75181000.0,180months
+LN-2023-00302,2022-03-16,SME,Manufacturing,Kisumu,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Land & Building,KES,60387000.0,12months
+LN-2024-00303,2023-12-22,SME,Transport,Kajiado,Diesel truck fleet expansion,Purchase of new diesel-powered heavy goods vehicles,Land & Building,KES,8023000.0,12months
+LN-2025-00304,2022-10-30,Corporate,Trade,Nairobi,General working capital facility,General working capital to support day-to-day operations; no specific green use,Equipment,KES,125828000.0,180months
+LN-2026-00305,2023-10-21,SME,Energy,Nairobi,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Cash Deposit,KES,39113000.0,24months
+LN-2022-00306,2026-09-12,SME,Manufacturing,Kilifi,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Land & Building,KES,66701000.0,48months
+LN-2023-00307,2023-03-22,SME,Hospitality,Kajiado,Hotel solar water heating installation,Install solar thermal water heating and energy-efficient equipment,Land & Building,USD,375100.0,120months
+LN-2024-00308,2025-01-18,Retail,Manufacturing,Nairobi,Energy-efficient industrial motor replacement,Replace inefficient motors with high-efficiency motors and variable speed drives,Vehicle,KES,12550000.0,48months
+LN-2025-00309,2023-03-11,SME,Agriculture,Kiambu,Solar-powered irrigation pumps for smallholder farms,Purchase and installation of solar photovoltaic irrigation pumps and drip irrigation systems,Guarantee,KES,25789000.0,240months
+LN-2026-00310,2026-07-14,Corporate,Energy,Laikipia,Utility-scale solar photovoltaic project,Development and operation of a 25 MW solar photovoltaic power plant,Land & Building,KES,379087000.0,18months
+LN-2022-00311,2024-07-29,SME,Water & Sanitation,Turkana,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Receivables,KES,55273000.0,240months
+LN-2023-00312,2025-05-09,Corporate,Trade,Kajiado,General working capital facility,General working capital to support day-to-day operations; no specific green use,Land & Building,KES,611862000.0,84months
+LN-2024-00313,2022-10-04,SME,Real Estate,Kajiado,Standard residential mortgage,Purchase of residential property; no documented energy performance information,Vehicle,KES,43333000.0,6months
+LN-2025-00314,2022-09-17,SME,Real Estate,Turkana,Standard residential mortgage,Purchase of residential property; no documented energy performance information,Land & Building,KES,34492000.0,36months
+LN-2026-00315,2026-05-19,SME,Transport,Turkana,Electric bus fleet financing,Acquisition of electric buses and installation of charging infrastructure,Vehicle,KES,10354000.0,240months
+LN-2022-00316,2024-04-09,SME,Real Estate,Uasin Gishu,Green commercial building retrofit,"Retrofit of building envelope, efficient HVAC, heat pumps and LED lighting",Guarantee,KES,11615000.0,60months
+LN-2023-00317,2026-07-17,Retail,Public Infrastructure,Machakos,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Receivables,KES,26074000.0,18months
+LN-2024-00318,2023-05-02,SME,Trade,Kajiado,General working capital facility,General working capital to support day-to-day operations; no specific green use,Guarantee,KES,36515000.0,12months
+LN-2025-00319,2025-10-06,SME,Manufacturing,Kakamega,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Cash Deposit,USD,415700.0,18months
+LN-2026-00320,2024-12-05,SME,Real Estate,Kiambu,Standard residential mortgage,Purchase of residential property; no documented energy performance information,Vehicle,KES,35151000.0,36months
+LN-2022-00321,2022-09-26,Corporate,Public Infrastructure,Machakos,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Vehicle,KES,147718000.0,84months
+LN-2023-00322,2023-12-17,SME,Public Infrastructure,Turkana,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Receivables,KES,50109000.0,180months
+LN-2024-00323,2024-11-18,Corporate,Real Estate,Kajiado,Green commercial building retrofit,"Retrofit of building envelope, efficient HVAC, heat pumps and LED lighting",Guarantee,USD,239600.0,12months
+LN-2025-00324,2023-07-09,SME,Manufacturing,Kajiado,Energy-efficient industrial motor replacement,Replace inefficient motors with high-efficiency motors and variable speed drives,Land & Building,KES,35709000.0,18months
+LN-2026-00325,2024-04-15,Retail,Energy,Kilifi,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Equipment,KES,19369000.0,6months
+LN-2022-00326,2024-04-09,SME,Agriculture,Kilifi,Commercial grain storage facility,Construction of energy-efficient grain storage with solar rooftop system,Cash Deposit,KES,48766000.0,60months
+LN-2023-00327,2023-09-07,Corporate,Agriculture,Kilifi,Climate-smart dairy production facility,"Investment in biogas digesters, manure management and energy-efficient milk cooling",Vehicle,KES,458685000.0,48months
+LN-2024-00328,2024-09-17,Corporate,Public Infrastructure,Kakamega,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Receivables,KES,423983000.0,48months
+LN-2025-00329,2024-10-24,Corporate,Water & Sanitation,Mombasa,Municipal wastewater treatment upgrade,Upgrade wastewater treatment plant and reuse treated water for irrigation,Guarantee,USD,1623100.0,6months
+LN-2026-00330,2025-02-15,SME,Energy,Machakos,Natural gas distribution network,Expansion of natural gas pipeline and associated fossil fuel infrastructure,Vehicle,KES,66985000.0,12months
+LN-2022-00331,2023-08-23,Corporate,Real Estate,Mombasa,Green commercial building retrofit,"Retrofit of building envelope, efficient HVAC, heat pumps and LED lighting",Guarantee,USD,2192100.0,36months
+LN-2023-00332,2024-08-19,SME,Trade,Nakuru,General working capital facility,General working capital to support day-to-day operations; no specific green use,Equipment,KES,53305000.0,84months
+LN-2024-00333,2024-07-10,Retail,Public Infrastructure,Kajiado,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Guarantee,KES,43705000.0,48months
+LN-2025-00334,2023-09-24,Corporate,Water & Sanitation,Nyeri,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Unsecured,KES,480965000.0,36months
+LN-2026-00335,2024-09-04,Corporate,Energy,Garissa,Natural gas distribution network,Expansion of natural gas pipeline and associated fossil fuel infrastructure,Unsecured,KES,599319000.0,18months
+LN-2022-00336,2026-04-01,SME,Water & Sanitation,Kiambu,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Equipment,USD,330300.0,18months
+LN-2023-00337,2025-07-07,SME,Trade,Nyeri,General working capital facility,General working capital to support day-to-day operations; no specific green use,Unsecured,KES,68039000.0,84months
+LN-2024-00338,2024-06-29,SME,Agriculture,Garissa,Agroforestry and soil restoration programme,"Establish agroforestry, restore degraded land and implement soil conservation",Receivables,KES,26900000.0,36months
+LN-2025-00339,2024-06-27,SME,Trade,Kajiado,General working capital facility,General working capital to support day-to-day operations; no specific green use,Land & Building,KES,42129000.0,180months
+LN-2026-00340,2026-01-05,Retail,Energy,Kilifi,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Guarantee,KES,10069000.0,84months
+LN-2022-00341,2022-04-08,SME,Hospitality,Garissa,Hotel solar water heating installation,Install solar thermal water heating and energy-efficient equipment,Guarantee,KES,71609000.0,120months
+LN-2023-00342,2022-05-07,SME,Energy,Nakuru,Mini-grid battery storage project,Deploy battery energy storage integrated with renewable mini-grid generation,Unsecured,KES,4959000.0,6months
+LN-2024-00343,2022-05-16,SME,Energy,Kisumu,Utility-scale solar photovoltaic project,Development and operation of a 25 MW solar photovoltaic power plant,Guarantee,KES,28568000.0,48months
+LN-2025-00344,2023-05-07,SME,Transport,Nyeri,Diesel truck fleet expansion,Purchase of new diesel-powered heavy goods vehicles,Vehicle,KES,14911000.0,12months
+LN-2026-00345,2025-07-02,Corporate,Transport,Nyeri,Electric bus fleet financing,Acquisition of electric buses and installation of charging infrastructure,Vehicle,KES,484809000.0,240months
+LN-2022-00346,2023-07-04,SME,Transport,Nyeri,Rail freight electrification upgrade,Electrification of rail freight operations and associated infrastructure,Cash Deposit,KES,1494000.0,180months
+LN-2023-00347,2024-02-04,SME,Energy,Kakamega,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Vehicle,KES,72842000.0,180months
+LN-2024-00348,2025-12-18,SME,Energy,Turkana,Mini-grid battery storage project,Deploy battery energy storage integrated with renewable mini-grid generation,Guarantee,KES,31799000.0,6months
+LN-2025-00349,2025-05-26,SME,Energy,Mombasa,Mini-grid battery storage project,Deploy battery energy storage integrated with renewable mini-grid generation,Cash Deposit,KES,51171000.0,60months
+LN-2026-00350,2022-09-26,SME,Agriculture,Kilifi,Solar-powered irrigation pumps for smallholder farms,Purchase and installation of solar photovoltaic irrigation pumps and drip irrigation systems,Vehicle,KES,10392000.0,240months
+LN-2022-00351,2024-06-08,SME,Trade,Kajiado,General working capital facility,General working capital to support day-to-day operations; no specific green use,Receivables,KES,81477000.0,36months
+LN-2023-00352,2023-10-01,Corporate,Agriculture,Nakuru,Commercial grain storage facility,Construction of energy-efficient grain storage with solar rooftop system,Receivables,KES,647088000.0,84months
+LN-2024-00353,2024-02-26,SME,Transport,Nakuru,Electric bus fleet financing,Acquisition of electric buses and installation of charging infrastructure,Guarantee,KES,26604000.0,48months
+LN-2025-00354,2025-09-13,Retail,Water & Sanitation,Nakuru,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Cash Deposit,KES,58530000.0,120months
+LN-2026-00355,2022-09-10,SME,Energy,Meru,Utility-scale solar photovoltaic project,Development and operation of a 25 MW solar photovoltaic power plant,Equipment,KES,33120000.0,84months
+LN-2022-00356,2025-05-19,SME,Energy,Kisumu,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Receivables,USD,419700.0,180months
+LN-2023-00357,2023-08-07,Retail,Transport,Garissa,Diesel truck fleet expansion,Purchase of new diesel-powered heavy goods vehicles,Cash Deposit,KES,17968000.0,48months
+LN-2024-00358,2022-01-19,SME,Water & Sanitation,Nakuru,Municipal wastewater treatment upgrade,Upgrade wastewater treatment plant and reuse treated water for irrigation,Receivables,KES,44751000.0,120months
+LN-2025-00359,2024-03-27,Retail,Trade,Meru,General working capital facility,General working capital to support day-to-day operations; no specific green use,Cash Deposit,KES,14311000.0,60months
+LN-2026-00360,2022-10-14,Retail,Public Infrastructure,Mombasa,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Land & Building,KES,71127000.0,6months
+LN-2022-00361,2026-05-30,SME,Real Estate,Garissa,Standard residential mortgage,Purchase of residential property; no documented energy performance information,Receivables,KES,47368000.0,240months
+LN-2023-00362,2026-09-27,SME,Real Estate,Turkana,Standard residential mortgage,Purchase of residential property; no documented energy performance information,Vehicle,KES,71361000.0,18months
+LN-2024-00363,2025-11-03,Corporate,Water & Sanitation,Uasin Gishu,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Cash Deposit,KES,98905000.0,6months
+LN-2025-00364,2026-09-30,SME,Agriculture,Nyeri,Agroforestry and soil restoration programme,"Establish agroforestry, restore degraded land and implement soil conservation",Cash Deposit,KES,38239000.0,60months
+LN-2026-00365,2026-01-15,Corporate,Public Infrastructure,Kisumu,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Guarantee,KES,59392000.0,180months
+LN-2022-00366,2023-11-19,SME,Transport,Kiambu,Rail freight electrification upgrade,Electrification of rail freight operations and associated infrastructure,Cash Deposit,KES,64264000.0,48months
+LN-2023-00367,2022-03-14,Corporate,Water & Sanitation,Mombasa,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Cash Deposit,KES,309308000.0,60months
+LN-2024-00368,2024-01-30,SME,Agriculture,Nakuru,Climate-smart dairy production facility,"Investment in biogas digesters, manure management and energy-efficient milk cooling",Cash Deposit,KES,13020000.0,84months
+LN-2025-00369,2023-06-21,SME,Public Infrastructure,Garissa,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Cash Deposit,KES,77127000.0,48months
+LN-2026-00370,2022-11-13,SME,Water & Sanitation,Kakamega,Municipal wastewater treatment upgrade,Upgrade wastewater treatment plant and reuse treated water for irrigation,Cash Deposit,KES,4034000.0,36months
+LN-2022-00371,2025-01-11,SME,Water & Sanitation,Nyeri,Municipal wastewater treatment upgrade,Upgrade wastewater treatment plant and reuse treated water for irrigation,Vehicle,KES,25002000.0,180months
+LN-2023-00372,2023-02-12,Retail,Trade,Uasin Gishu,General working capital facility,General working capital to support day-to-day operations; no specific green use,Receivables,KES,41794000.0,12months
+LN-2024-00373,2026-10-09,SME,Energy,Garissa,Mini-grid battery storage project,Deploy battery energy storage integrated with renewable mini-grid generation,Land & Building,KES,42056000.0,240months
+LN-2025-00374,2024-10-23,SME,Transport,Kilifi,Rail freight electrification upgrade,Electrification of rail freight operations and associated infrastructure,Cash Deposit,KES,7379000.0,180months
+LN-2026-00375,2023-04-16,Corporate,Transport,Kakamega,Diesel truck fleet expansion,Purchase of new diesel-powered heavy goods vehicles,Guarantee,KES,549584000.0,120months
+LN-2022-00376,2023-03-03,Corporate,Transport,Machakos,Rail freight electrification upgrade,Electrification of rail freight operations and associated infrastructure,Equipment,KES,417332000.0,240months
+LN-2023-00377,2024-08-31,Corporate,Agriculture,Laikipia,Climate-smart dairy production facility,"Investment in biogas digesters, manure management and energy-efficient milk cooling",Receivables,KES,438270000.0,6months
+LN-2024-00378,2025-02-10,SME,Water & Sanitation,Machakos,Municipal wastewater treatment upgrade,Upgrade wastewater treatment plant and reuse treated water for irrigation,Cash Deposit,KES,64906000.0,60months
+LN-2025-00379,2024-12-10,Retail,Transport,Turkana,Rail freight electrification upgrade,Electrification of rail freight operations and associated infrastructure,Guarantee,KES,31320000.0,6months
+LN-2026-00380,2022-04-12,SME,Energy,Nyeri,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Receivables,KES,45975000.0,240months
+LN-2022-00381,2026-03-23,SME,Hospitality,Nakuru,Hotel solar water heating installation,Install solar thermal water heating and energy-efficient equipment,Vehicle,KES,71820000.0,120months
+LN-2023-00382,2023-08-16,SME,Agriculture,Kajiado,Agroforestry and soil restoration programme,"Establish agroforestry, restore degraded land and implement soil conservation",Guarantee,KES,41148000.0,240months
+LN-2024-00383,2024-07-18,Corporate,Real Estate,Mombasa,Green commercial building retrofit,"Retrofit of building envelope, efficient HVAC, heat pumps and LED lighting",Cash Deposit,USD,4269200.0,36months
+LN-2025-00384,2025-09-07,SME,Real Estate,Kisumu,Standard residential mortgage,Purchase of residential property; no documented energy performance information,Guarantee,KES,43031000.0,24months
+LN-2026-00385,2024-01-25,SME,Trade,Uasin Gishu,General working capital facility,General working capital to support day-to-day operations; no specific green use,Vehicle,KES,50009000.0,36months
+LN-2022-00386,2026-05-11,Corporate,Energy,Nyeri,Utility-scale solar photovoltaic project,Development and operation of a 25 MW solar photovoltaic power plant,Unsecured,KES,553876000.0,60months
+LN-2023-00387,2023-11-04,Retail,Water & Sanitation,Kajiado,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Vehicle,KES,42525000.0,6months
+LN-2024-00388,2023-08-20,SME,Agriculture,Meru,Commercial grain storage facility,Construction of energy-efficient grain storage with solar rooftop system,Equipment,KES,45287000.0,84months
+LN-2025-00389,2024-06-23,Retail,Transport,Kisumu,Electric bus fleet financing,Acquisition of electric buses and installation of charging infrastructure,Equipment,USD,261700.0,36months
+LN-2026-00390,2022-07-03,Corporate,Energy,Kakamega,Utility-scale solar photovoltaic project,Development and operation of a 25 MW solar photovoltaic power plant,Guarantee,KES,596931000.0,6months
+LN-2022-00391,2025-01-05,SME,Hospitality,Mombasa,Hotel solar water heating installation,Install solar thermal water heating and energy-efficient equipment,Vehicle,KES,15294000.0,60months
+LN-2023-00392,2025-01-08,SME,Trade,Kajiado,General working capital facility,General working capital to support day-to-day operations; no specific green use,Equipment,KES,28968000.0,120months
+LN-2024-00393,2023-07-08,Corporate,Manufacturing,Garissa,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Guarantee,KES,23936000.0,84months
+LN-2025-00394,2022-12-02,Corporate,Transport,Kisumu,Electric bus fleet financing,Acquisition of electric buses and installation of charging infrastructure,Land & Building,KES,603430000.0,240months
+LN-2026-00395,2025-04-23,Corporate,Agriculture,Mombasa,Commercial grain storage facility,Construction of energy-efficient grain storage with solar rooftop system,Equipment,KES,205438000.0,6months
+LN-2022-00396,2024-02-24,Retail,Manufacturing,Nakuru,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Unsecured,USD,392100.0,6months
+LN-2023-00397,2024-09-18,Corporate,Manufacturing,Nakuru,Energy-efficient industrial motor replacement,Replace inefficient motors with high-efficiency motors and variable speed drives,Land & Building,USD,1434500.0,36months
+LN-2024-00398,2022-01-13,SME,Agriculture,Kakamega,Solar-powered irrigation pumps for smallholder farms,Purchase and installation of solar photovoltaic irrigation pumps and drip irrigation systems,Vehicle,KES,59832000.0,48months
+LN-2025-00399,2024-07-09,Retail,Public Infrastructure,Nyeri,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Unsecured,KES,83458000.0,18months
+LN-2026-00400,2025-01-14,SME,Hospitality,Mombasa,Hotel solar water heating installation,Install solar thermal water heating and energy-efficient equipment,Equipment,KES,52825000.0,48months
+LN-2022-00401,2026-03-19,Corporate,Public Infrastructure,Laikipia,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Unsecured,KES,496840000.0,48months
+LN-2023-00402,2024-04-15,Corporate,Real Estate,Kajiado,Standard residential mortgage,Purchase of residential property; no documented energy performance information,Unsecured,KES,587936000.0,180months
+LN-2024-00403,2024-06-20,Retail,Manufacturing,Nyeri,Energy-efficient industrial motor replacement,Replace inefficient motors with high-efficiency motors and variable speed drives,Guarantee,KES,81882000.0,60months
+LN-2025-00404,2025-06-15,SME,Energy,Nakuru,Utility-scale solar photovoltaic project,Development and operation of a 25 MW solar photovoltaic power plant,Land & Building,KES,66525000.0,24months
+LN-2026-00405,2024-03-17,SME,Real Estate,Meru,Green commercial building retrofit,"Retrofit of building envelope, efficient HVAC, heat pumps and LED lighting",Vehicle,KES,9920000.0,48months
+LN-2022-00406,2026-02-25,Corporate,Energy,Nairobi,Mini-grid battery storage project,Deploy battery energy storage integrated with renewable mini-grid generation,Guarantee,KES,478209000.0,48months
+LN-2023-00407,2025-11-17,SME,Transport,Kiambu,Diesel truck fleet expansion,Purchase of new diesel-powered heavy goods vehicles,Receivables,KES,47126000.0,18months
+LN-2024-00408,2024-02-10,Retail,Hospitality,Garissa,Hotel solar water heating installation,Install solar thermal water heating and energy-efficient equipment,Guarantee,KES,55685000.0,36months
+LN-2025-00409,2023-12-31,Corporate,Energy,Kisumu,Utility-scale solar photovoltaic project,Development and operation of a 25 MW solar photovoltaic power plant,Equipment,KES,640099000.0,24months
+LN-2026-00410,2026-08-25,SME,Energy,Meru,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Vehicle,KES,24677000.0,180months
+LN-2022-00411,2025-12-08,Corporate,Manufacturing,Garissa,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Unsecured,KES,489489000.0,120months
+LN-2023-00412,2025-07-08,Corporate,Transport,Kilifi,Electric bus fleet financing,Acquisition of electric buses and installation of charging infrastructure,Cash Deposit,KES,230448000.0,12months
+LN-2024-00413,2022-01-09,SME,Public Infrastructure,Uasin Gishu,LED street lighting programme,Replace conventional streetlights with energy-efficient LED luminaires,Land & Building,KES,3720000.0,180months
+LN-2025-00414,2022-08-05,Retail,Agriculture,Garissa,Climate-smart dairy production facility,"Investment in biogas digesters, manure management and energy-efficient milk cooling",Cash Deposit,KES,66130000.0,180months
+LN-2026-00415,2026-08-13,SME,Energy,Turkana,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Guarantee,KES,83775000.0,12months
+LN-2022-00416,2024-05-06,Corporate,Transport,Meru,Electric bus fleet financing,Acquisition of electric buses and installation of charging infrastructure,Receivables,KES,306513000.0,120months
+LN-2023-00417,2023-07-24,SME,Agriculture,Nyeri,Climate-smart dairy production facility,"Investment in biogas digesters, manure management and energy-efficient milk cooling",Land & Building,KES,35131000.0,180months
+LN-2024-00418,2026-09-08,SME,Agriculture,Kajiado,Agroforestry and soil restoration programme,"Establish agroforestry, restore degraded land and implement soil conservation",Receivables,KES,67515000.0,6months
+LN-2025-00419,2025-02-11,Retail,Real Estate,Laikipia,Green commercial building retrofit,"Retrofit of building envelope, efficient HVAC, heat pumps and LED lighting",Land & Building,KES,47325000.0,12months
+LN-2026-00420,2022-05-29,SME,Manufacturing,Kiambu,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Land & Building,KES,68225000.0,6months
+LN-2022-00421,2023-04-11,SME,Trade,Machakos,General working capital facility,General working capital to support day-to-day operations; no specific green use,Unsecured,KES,69964000.0,18months
+LN-2023-00422,2026-06-07,SME,Manufacturing,Garissa,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Receivables,KES,3383000.0,60months
+LN-2024-00423,2022-04-07,Corporate,Agriculture,Kilifi,Commercial grain storage facility,Construction of energy-efficient grain storage with solar rooftop system,Guarantee,KES,39264000.0,18months
+LN-2025-00424,2023-10-15,SME,Water & Sanitation,Nyeri,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Guarantee,KES,9512000.0,18months
+LN-2026-00425,2026-06-19,Retail,Transport,Kajiado,Diesel truck fleet expansion,Purchase of new diesel-powered heavy goods vehicles,Receivables,KES,60699000.0,36months
+LN-2022-00426,2025-03-27,SME,Agriculture,Machakos,Agroforestry and soil restoration programme,"Establish agroforestry, restore degraded land and implement soil conservation",Receivables,KES,65823000.0,24months
+LN-2023-00427,2022-01-15,SME,Water & Sanitation,Mombasa,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Land & Building,USD,484000.0,12months
+LN-2024-00428,2026-02-23,Corporate,Manufacturing,Garissa,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Equipment,KES,522160000.0,6months
+LN-2025-00429,2023-10-31,SME,Transport,Kakamega,Electric bus fleet financing,Acquisition of electric buses and installation of charging infrastructure,Guarantee,KES,20127000.0,180months
+LN-2026-00430,2022-03-27,SME,Agriculture,Nairobi,Climate-smart dairy production facility,"Investment in biogas digesters, manure management and energy-efficient milk cooling",Cash Deposit,KES,52956000.0,24months
+LN-2022-00431,2023-02-13,Corporate,Transport,Kajiado,Electric bus fleet financing,Acquisition of electric buses and installation of charging infrastructure,Vehicle,KES,10889000.0,120months
+LN-2023-00432,2026-02-10,Retail,Transport,Laikipia,Diesel truck fleet expansion,Purchase of new diesel-powered heavy goods vehicles,Cash Deposit,KES,43865000.0,180months
+LN-2024-00433,2023-04-06,SME,Water & Sanitation,Garissa,Municipal wastewater treatment upgrade,Upgrade wastewater treatment plant and reuse treated water for irrigation,Cash Deposit,KES,2759000.0,240months
+LN-2025-00434,2025-03-31,SME,Transport,Kisumu,Diesel truck fleet expansion,Purchase of new diesel-powered heavy goods vehicles,Guarantee,KES,34265000.0,180months
+LN-2026-00435,2025-05-09,Corporate,Energy,Machakos,Natural gas distribution network,Expansion of natural gas pipeline and associated fossil fuel infrastructure,Vehicle,KES,439175000.0,6months
+LN-2022-00436,2026-04-17,Corporate,Manufacturing,Uasin Gishu,Energy-efficient industrial motor replacement,Replace inefficient motors with high-efficiency motors and variable speed drives,Equipment,KES,160577000.0,60months
+LN-2023-00437,2023-12-28,SME,Real Estate,Kajiado,Standard residential mortgage,Purchase of residential property; no documented energy performance information,Unsecured,KES,29746000.0,24months
+LN-2024-00438,2026-02-01,SME,Transport,Laikipia,Diesel truck fleet expansion,Purchase of new diesel-powered heavy goods vehicles,Land & Building,KES,72571000.0,84months
+LN-2025-00439,2026-04-29,SME,Agriculture,Machakos,Agroforestry and soil restoration programme,"Establish agroforestry, restore degraded land and implement soil conservation",Receivables,KES,50280000.0,18months
+LN-2026-00440,2023-06-08,SME,Transport,Uasin Gishu,Diesel truck fleet expansion,Purchase of new diesel-powered heavy goods vehicles,Unsecured,KES,33891000.0,84months
+LN-2022-00441,2022-07-20,SME,Water & Sanitation,Laikipia,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Vehicle,KES,75386000.0,6months
+LN-2023-00442,2023-04-26,Corporate,Manufacturing,Kakamega,Energy-efficient industrial motor replacement,Replace inefficient motors with high-efficiency motors and variable speed drives,Equipment,KES,128435000.0,12months
+LN-2024-00443,2025-04-03,Corporate,Energy,Nyeri,Mini-grid battery storage project,Deploy battery energy storage integrated with renewable mini-grid generation,Unsecured,KES,227517000.0,24months
+LN-2025-00444,2022-05-29,SME,Water & Sanitation,Garissa,Municipal wastewater treatment upgrade,Upgrade wastewater treatment plant and reuse treated water for irrigation,Guarantee,KES,61070000.0,24months
+LN-2026-00445,2024-01-14,Corporate,Energy,Kajiado,Utility-scale solar photovoltaic project,Development and operation of a 25 MW solar photovoltaic power plant,Guarantee,KES,649193000.0,24months
+LN-2022-00446,2025-11-14,Corporate,Transport,Machakos,Rail freight electrification upgrade,Electrification of rail freight operations and associated infrastructure,Vehicle,KES,198264000.0,120months
+LN-2023-00447,2025-09-18,SME,Real Estate,Nyeri,Standard residential mortgage,Purchase of residential property; no documented energy performance information,Vehicle,KES,11846000.0,36months
+LN-2024-00448,2023-12-15,SME,Water & Sanitation,Meru,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Unsecured,KES,48970000.0,84months
+LN-2025-00449,2022-11-23,Retail,Water & Sanitation,Uasin Gishu,Municipal wastewater treatment upgrade,Upgrade wastewater treatment plant and reuse treated water for irrigation,Cash Deposit,KES,59650000.0,6months
+LN-2026-00450,2026-10-12,Corporate,Transport,Nairobi,Diesel truck fleet expansion,Purchase of new diesel-powered heavy goods vehicles,Cash Deposit,KES,390127000.0,180months
+LN-2022-00451,2022-04-16,SME,Manufacturing,Mombasa,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Cash Deposit,KES,77822000.0,60months
+LN-2023-00452,2023-11-18,SME,Transport,Kilifi,Diesel truck fleet expansion,Purchase of new diesel-powered heavy goods vehicles,Vehicle,USD,325900.0,48months
+LN-2024-00453,2023-08-26,Retail,Trade,Kilifi,General working capital facility,General working capital to support day-to-day operations; no specific green use,Equipment,KES,31216000.0,84months
+LN-2025-00454,2022-08-24,SME,Water & Sanitation,Laikipia,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Cash Deposit,KES,5942000.0,18months
+LN-2026-00455,2023-09-07,SME,Agriculture,Turkana,Climate-smart dairy production facility,"Investment in biogas digesters, manure management and energy-efficient milk cooling",Land & Building,KES,1747000.0,240months
+LN-2022-00456,2022-12-20,SME,Agriculture,Turkana,Solar-powered irrigation pumps for smallholder farms,Purchase and installation of solar photovoltaic irrigation pumps and drip irrigation systems,Guarantee,KES,38665000.0,12months
+LN-2023-00457,2026-08-13,SME,Energy,Nyeri,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Cash Deposit,KES,29344000.0,6months
+LN-2024-00458,2025-01-15,Retail,Transport,Kilifi,Rail freight electrification upgrade,Electrification of rail freight operations and associated infrastructure,Cash Deposit,KES,35877000.0,6months
+LN-2025-00459,2026-04-02,SME,Agriculture,Nairobi,Agroforestry and soil restoration programme,"Establish agroforestry, restore degraded land and implement soil conservation",Cash Deposit,KES,63979000.0,36months
+LN-2026-00460,2026-08-06,SME,Real Estate,Turkana,Standard residential mortgage,Purchase of residential property; no documented energy performance information,Unsecured,KES,46088000.0,60months
+LN-2022-00461,2026-09-12,SME,Energy,Kiambu,Natural gas distribution network,Expansion of natural gas pipeline and associated fossil fuel infrastructure,Equipment,KES,76270000.0,24months
+LN-2023-00462,2023-05-13,SME,Transport,Turkana,Rail freight electrification upgrade,Electrification of rail freight operations and associated infrastructure,Land & Building,KES,20174000.0,60months
+LN-2024-00463,2024-09-07,Retail,Water & Sanitation,Meru,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Vehicle,KES,77293000.0,24months
+LN-2025-00464,2023-07-24,Corporate,Agriculture,Turkana,Commercial grain storage facility,Construction of energy-efficient grain storage with solar rooftop system,Land & Building,KES,347966000.0,6months
+LN-2026-00465,2026-09-18,SME,Manufacturing,Nyeri,Energy-efficient industrial motor replacement,Replace inefficient motors with high-efficiency motors and variable speed drives,Land & Building,KES,50316000.0,240months
+LN-2022-00466,2025-07-23,SME,Energy,Turkana,Natural gas distribution network,Expansion of natural gas pipeline and associated fossil fuel infrastructure,Cash Deposit,KES,55629000.0,48months
+LN-2023-00467,2022-02-13,Retail,Energy,Garissa,Utility-scale solar photovoltaic project,Development and operation of a 25 MW solar photovoltaic power plant,Unsecured,KES,20706000.0,24months
+LN-2024-00468,2023-06-08,SME,Energy,Nairobi,Mini-grid battery storage project,Deploy battery energy storage integrated with renewable mini-grid generation,Vehicle,USD,212200.0,240months
+LN-2025-00469,2022-11-07,Corporate,Agriculture,Nairobi,Agroforestry and soil restoration programme,"Establish agroforestry, restore degraded land and implement soil conservation",Land & Building,KES,569310000.0,48months
+LN-2026-00470,2022-09-30,Corporate,Transport,Kajiado,Electric bus fleet financing,Acquisition of electric buses and installation of charging infrastructure,Land & Building,KES,189845000.0,60months
+LN-2022-00471,2022-04-17,SME,Real Estate,Mombasa,Standard residential mortgage,Purchase of residential property; no documented energy performance information,Guarantee,KES,67370000.0,60months
+LN-2023-00472,2024-09-09,SME,Agriculture,Kajiado,Agroforestry and soil restoration programme,"Establish agroforestry, restore degraded land and implement soil conservation",Cash Deposit,KES,66679000.0,12months
+LN-2024-00473,2025-01-16,SME,Water & Sanitation,Machakos,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Vehicle,KES,40613000.0,12months
+LN-2025-00474,2024-02-07,Corporate,Transport,Kakamega,Rail freight electrification upgrade,Electrification of rail freight operations and associated infrastructure,Land & Building,KES,646599000.0,48months
+LN-2026-00475,2024-10-27,Corporate,Real Estate,Meru,Green commercial building retrofit,"Retrofit of building envelope, efficient HVAC, heat pumps and LED lighting",Cash Deposit,KES,530998000.0,48months
+LN-2022-00476,2025-03-26,SME,Manufacturing,Kilifi,Energy-efficient industrial motor replacement,Replace inefficient motors with high-efficiency motors and variable speed drives,Land & Building,KES,76741000.0,60months
+LN-2023-00477,2023-04-13,SME,Transport,Mombasa,Rail freight electrification upgrade,Electrification of rail freight operations and associated infrastructure,Vehicle,KES,15944000.0,12months
+LN-2024-00478,2025-10-10,SME,Energy,Kajiado,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Vehicle,KES,47894000.0,60months
+LN-2025-00479,2023-07-14,SME,Water & Sanitation,Nairobi,Water distribution network rehabilitation,Reduce non-revenue water through leak detection and efficient pumping,Vehicle,USD,427600.0,84months
+LN-2026-00480,2022-06-28,SME,Real Estate,Kiambu,Green commercial building retrofit,"Retrofit of building envelope, efficient HVAC, heat pumps and LED lighting",Cash Deposit,KES,81216000.0,84months
+LN-2022-00481,2025-09-26,SME,Agriculture,Kiambu,Agroforestry and soil restoration programme,"Establish agroforestry, restore degraded land and implement soil conservation",Cash Deposit,KES,36944000.0,48months
+LN-2023-00482,2024-06-16,Corporate,Agriculture,Kajiado,Commercial grain storage facility,Construction of energy-efficient grain storage with solar rooftop system,Land & Building,KES,31011000.0,60months
+LN-2024-00483,2026-06-30,SME,Real Estate,Kajiado,Standard residential mortgage,Purchase of residential property; no documented energy performance information,Equipment,KES,8979000.0,120months
+LN-2025-00484,2026-08-07,SME,Energy,Kilifi,Mini-grid battery storage project,Deploy battery energy storage integrated with renewable mini-grid generation,Vehicle,KES,3731000.0,18months
+LN-2026-00485,2022-03-31,SME,Real Estate,Nakuru,Standard residential mortgage,Purchase of residential property; no documented energy performance information,Vehicle,KES,5804000.0,60months
+LN-2022-00486,2023-03-07,SME,Manufacturing,Kajiado,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Equipment,KES,38821000.0,36months
+LN-2023-00487,2023-04-07,Corporate,Trade,Mombasa,General working capital facility,General working capital to support day-to-day operations; no specific green use,Vehicle,KES,208670000.0,18months
+LN-2024-00488,2024-06-22,Retail,Agriculture,Uasin Gishu,Solar-powered irrigation pumps for smallholder farms,Purchase and installation of solar photovoltaic irrigation pumps and drip irrigation systems,Unsecured,KES,4569000.0,60months
+LN-2025-00489,2026-01-30,SME,Water & Sanitation,Machakos,Municipal wastewater treatment upgrade,Upgrade wastewater treatment plant and reuse treated water for irrigation,Cash Deposit,KES,32837000.0,240months
+LN-2026-00490,2022-07-15,SME,Energy,Kakamega,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Receivables,USD,41400.0,24months
+LN-2022-00491,2026-04-21,SME,Water & Sanitation,Machakos,Municipal wastewater treatment upgrade,Upgrade wastewater treatment plant and reuse treated water for irrigation,Guarantee,USD,136900.0,36months
+LN-2023-00492,2025-05-06,Retail,Trade,Kajiado,General working capital facility,General working capital to support day-to-day operations; no specific green use,Vehicle,KES,25851000.0,60months
+LN-2024-00493,2024-05-08,SME,Manufacturing,Garissa,Energy-efficient industrial motor replacement,Replace inefficient motors with high-efficiency motors and variable speed drives,Cash Deposit,KES,35558000.0,180months
+LN-2025-00494,2023-11-21,Corporate,Energy,Nyeri,Natural gas distribution network,Expansion of natural gas pipeline and associated fossil fuel infrastructure,Guarantee,KES,9066000.0,84months
+LN-2026-00495,2023-05-23,SME,Transport,Kisumu,Electric bus fleet financing,Acquisition of electric buses and installation of charging infrastructure,Unsecured,KES,73369000.0,12months
+LN-2022-00496,2022-07-16,Corporate,Manufacturing,Nakuru,Coal-fired boiler refurbishment,Refurbishment of coal-fired industrial boiler and related equipment,Vehicle,KES,8792000.0,24months
+LN-2023-00497,2022-07-14,Corporate,Energy,Kajiado,Wind farm construction loan,Construction of wind turbines and associated renewable energy infrastructure,Cash Deposit,KES,322260000.0,84months
+LN-2024-00498,2024-06-08,Corporate,Trade,Nyeri,General working capital facility,General working capital to support day-to-day operations; no specific green use,Cash Deposit,KES,221846000.0,60months
+LN-2025-00499,2023-12-19,Corporate,Agriculture,Uasin Gishu,Climate-smart dairy production facility,"Investment in biogas digesters, manure management and energy-efficient milk cooling",Cash Deposit,KES,509133000.0,120months
+LN-2026-00500,2024-01-25,SME,Agriculture,Mombasa,Commercial grain storage facility,Construction of energy-efficient grain storage with solar rooftop system,Equipment,KES,71542000.0,48months
